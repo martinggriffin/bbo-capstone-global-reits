@@ -18,7 +18,7 @@ Purpose. To test which probability tools hold up on UK listed property data, and
 
 | Component | What the course asked | What was done |
 |---|---|---|
-| 3.1 GitHub profile and repository | Create a professional GitHub profile and a capstone repository with a README | Profile and this repository set up (completed 20 December 2026) |
+| 3.1 GitHub profile and repository | Create a professional GitHub profile and a capstone repository with a README | Profile and this repository set up; posted on Canvas 21 December 2026 |
 | Own-data practice (Stage 1) | Apply the module's methods to a problem of your choosing | Probability methods applied to ten UK REITs and gilt yields, set out below |
 
 ## 2. Technical learning
