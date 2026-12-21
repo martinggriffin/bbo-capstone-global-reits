@@ -34,7 +34,7 @@ Stage 1 builds on my Imperial Data Analytics capstone, [UK Listed Property After
 | 4 | Estimation, regression, bootstrapping | [M04_Statistics](stage1/M04_Statistics/) | Complete |
 | 5 | Data splitting, bias–variance | [M05_Data_Splitting](stage1/M05_Data_Splitting/) | Complete |
 | 6 | Predictive performance measures | [M06_Performance_Evaluation](stage1/M06_Performance_Evaluation/) | Complete |
-| 7 | Oversampling, cross-validation, tuning | [M07_Oversampling_Cross_Validation](stage1/M07_Oversampling_Cross_Validation/) | Analysis complete; course post pending |
+| 7 | Oversampling, cross-validation, tuning | [M07_Oversampling_Cross_Validation](stage1/M07_Oversampling_Cross_Validation/) | Complete |
 | 8 | Nearest neighbours, hyperparameter tuning | [M08_Nearest_Neighbours_Tuning](stage1/M08_Nearest_Neighbours_Tuning/) | Analysis complete; course post pending |
 | 9–11 | To follow | | |
 

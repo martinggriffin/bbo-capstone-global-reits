@@ -21,7 +21,7 @@ Findings so far. Since July 2022, UK REIT returns show a material association wi
 | 4 | Estimation, regression, bootstrapping | [M04_Statistics](M04_Statistics/) | Complete |
 | 5 | Data splitting, bias–variance | [M05_Data_Splitting](M05_Data_Splitting/) | Complete |
 | 6 | Predictive performance measures | [M06_Performance_Evaluation](M06_Performance_Evaluation/) | Complete |
-| 7 | Oversampling, cross-validation, tuning | [M07_Oversampling_Cross_Validation](M07_Oversampling_Cross_Validation/) | Analysis complete; course post pending |
+| 7 | Oversampling, cross-validation, tuning | [M07_Oversampling_Cross_Validation](M07_Oversampling_Cross_Validation/) | Complete |
 | 8 | Nearest neighbours, hyperparameter tuning | [M08_Nearest_Neighbours_Tuning](M08_Nearest_Neighbours_Tuning/) | In progress |
 
 ## 2. Targets used across the modules

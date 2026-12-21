@@ -8,7 +8,7 @@ Capstone, Stage 1
 | Module | 7 of 25: Advanced Predictive Performance Evaluation |
 | Author | Martin Griffin |
 | Work dated | 13–14 December 2026 |
-| Status | Analysis complete. Experiment 1 figures re-checked against the saved notebook outputs. Experiment 2 pending verification. The 7.1 post is final (capstone_7_1_post.md) and ready to post on Canvas |
+| Status | Analysis complete. Experiment 1 figures re-checked against the saved notebook outputs. Experiment 2 pending verification. The 7.1 post is on Canvas (21 December 2026) |
 
 Purpose. To test whether oversampling and cross-validation, applied with leakage controls, give a usable warning of large falls in UK listed property.
 
@@ -18,7 +18,7 @@ Purpose. To test whether oversampling and cross-validation, applied with leakage
 
 | Component | What the course asked | What was done |
 |---|---|---|
-| 7.1 Oversampling and cross-validation | A plan for handling imbalanced data, cross-validation and tuning | Plan written, then run in a notebook to check each claim. Final post: [capstone_7_1_post.md](capstone_7_1_post.md), ready to post |
+| 7.1 Oversampling and cross-validation | A plan for handling imbalanced data, cross-validation and tuning | Plan written, then run in a notebook to check each claim. Posted on Canvas 21 December 2026: [capstone_7_1_post.md](capstone_7_1_post.md) |
 
 ## 2. Technical learning
 

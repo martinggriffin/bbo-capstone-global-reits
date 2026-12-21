@@ -1,6 +1,6 @@
 # Capstone Component 7.1: Application of Oversampling and Cross-Validation to UK REITs
 
-Final text, 21 December 2026. Every figure checked against M7_Capstone_Oversampling_CV.ipynb.
+Posted on Canvas, 21 December 2026. Every figure checked against M7_Capstone_Oversampling_CV.ipynb.
 
 &nbsp;
 
