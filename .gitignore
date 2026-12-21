@@ -1,6 +1,12 @@
-data/raw/
-data/*.csv
+# Licensed data and generated outputs stay off the repository
+data/private/
+data/synthetic/
+outputs/
 *.zip
-.ipynb_checkpoints/
+# Python and notebook clutter
 __pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+# Secrets
 .env
+*.key
