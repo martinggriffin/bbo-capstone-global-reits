@@ -26,6 +26,18 @@ Place these in data/private/, which is excluded from the repository by .gitignor
 
 The Bank of England rates are public and could be published; they are kept with the other inputs so the three files stay consistent.
 
+Module 8 notebooks read these further files from the same folder.
+
+| File | Columns | Source |
+|---|---|---|
+| m8_sector_daily.csv | Date, sector, market, gilt10, curve, gilt_change, dispersion: daily series worked out from ten UK REITs, the FTSE 100 and gilt yields | Yahoo Finance; gilt yields |
+| caravan.csv | The caravan insurance data without its row-number column | ISLR package, Caravan data |
+| M08_UK_Macro_Snapshot.csv | month_end, UK_10y, UK_cpi_yoy_lag2_pct | 10-year gilt yield and annual CPI inflation, month end, author's snapshot |
+| m8_uk_reit_total_return_daily.csv | Date, then one column of daily total-return prices per company | EODHD |
+| m8_uk_rates_daily.csv | Date, y10, short | Bank of England, with later gilt yields from EODHD |
+| m8_british_land_monthly.csv, m8_uk_reit_months.csv | Built from the two files above by src/hold_or_cash.py --column BLND --write-notebook-files | Derived |
+| m8_us_reit_monthly.csv | One row per month: rate, return and dividend yield features, R (next month's return), C (cash), trend, y | FTSE Nareit All Equity REITs index and US interest rates |
+
 ## 3. Synthetic stand-ins
 
 &nbsp;

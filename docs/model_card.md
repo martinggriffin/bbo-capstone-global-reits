@@ -84,6 +84,6 @@ Reading the results: in validation the chosen model matched persistence (MCC 0.1
 
 - Simple models were more stable. Random forests scored lower than logistic regression in date-ordered validation.
 
-- In Module 8, a nearest-neighbour model on a related target (20-day gilt sensitivity) had MCC 0.315 on its test period against 0.118 for persistence. On the next 90 dates it predicted the same class every time, so that advantage was not confirmed (stage1/M08_Nearest_Neighbours_Tuning).
+- In Module 8, a nearest-neighbour model on a related target (20-day gilt sensitivity) had MCC 0.315 on its test period against 0.118 for persistence. On the next 90 dates it predicted the same class every time, so that advantage was not confirmed. All of its correct "low" calls came from one episode in April and May 2025. A separate test of holding shares or cash found that tuned models did not beat buy and hold (stage1/M08_Nearest_Neighbours_Tuning).
 
 - Use: the model is suited to studying whether warning is possible. It is not suited to trading or investment decisions.

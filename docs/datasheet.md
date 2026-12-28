@@ -41,6 +41,8 @@ How many instances are there?
 | Main panel, ten UK REITs | 1,260 days | June 2021 to June 2026 | Modules 3 to 5, Module 8 |
 | Long history, sector index | 7,986 days | 3 December 1993 to 20 November 2026 | Modules 6 and 7 |
 | Module 7 modelling panel | 7,674 days | 22 September 1995 to 27 August 2026 | Module 7 (first year lost to 252-day windows; last 60 days lack a full label window) |
+| British Land and nine other UK REITs, total return | 383 monthly decisions for British Land | November 1994 to September 2026 | Module 8 |
+| US REIT index, total return | 646 monthly decisions | December 1972 to September 2026 | Module 8 |
 | Government bond yields | 443 months | January 1990 to November 2026 | Rate context, Modules 3 to 8 |
 
 The ten companies in the main panel are SGRO, LAND, BLND, UTG, BBOX, LMP, BYG, DLN, GPE and SHC. The long history averages 1.9 companies a day in the 1990s, 5.0 in the 2000s, 9.2 in the 2010s and 9.9 in the 2020s.
@@ -102,7 +104,9 @@ Yes.
 
 - Module 8 label: 1 if the sector's market-adjusted sensitivity to the 10-year gilt over the next 20 trading days is −5% or less per 100 basis points.
 
-- Return basis differs by module: price returns in Modules 3, 5, 6, 7 and 8; dividends added in Module 4.
+- Module 8 shares-or-cash label: 1 if the shares return less than cash over the next month, otherwise 0. The decision uses prices up to the second-last trading day of the month in the UK test.
+
+- Return basis differs by module: price returns in Modules 3, 5, 6 and 7 and in the Module 8 rate-sensitivity study; dividends added in Module 4 and in the Module 8 British Land and US REIT tests.
 
 &nbsp;
 

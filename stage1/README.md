@@ -4,8 +4,8 @@
 |---|---|
 | Programme | Professional Certificate in Machine Learning and Artificial Intelligence, Imperial College Business School |
 | Author | Martin Griffin |
-| Updated | 21 December 2026 |
-| Status | Modules 3 to 7 complete; Module 8 in progress; later Stage 1 modules to follow |
+| Updated | 28 December 2026 |
+| Status | Modules 3 to 8 complete; later Stage 1 modules to follow |
 
 Question. Can a model give usable warning of a large fall in UK listed property, and how strongly are sector returns associated with government bond yields?
 
@@ -22,7 +22,7 @@ Findings so far. Since July 2022, UK REIT returns show a material association wi
 | 5 | Data splitting, bias–variance | [M05_Data_Splitting](M05_Data_Splitting/) | Complete |
 | 6 | Predictive performance measures | [M06_Performance_Evaluation](M06_Performance_Evaluation/) | Complete |
 | 7 | Oversampling, cross-validation, tuning | [M07_Oversampling_Cross_Validation](M07_Oversampling_Cross_Validation/) | Complete |
-| 8 | Nearest neighbours, hyperparameter tuning | [M08_Nearest_Neighbours_Tuning](M08_Nearest_Neighbours_Tuning/) | In progress |
+| 8 | Nearest neighbours, hyperparameter tuning | [M08_Nearest_Neighbours_Tuning](M08_Nearest_Neighbours_Tuning/) | Complete |
 
 ## 2. Targets used across the modules
 
@@ -32,6 +32,8 @@ Findings so far. Since July 2022, UK REIT returns show a material association wi
 |---|---|---|---|
 | Monthly return | 6 | Next month's return on the UK REIT sector | Zero-return forecast |
 | 60-day rate regime | 6 | Whether the sector will be rate-sensitive over the next 60 trading days (definition as set in the Module 6 notebook) | Persistence: today's regime continues |
+| 20-day rate sensitivity | 8 | Whether the sector's market-adjusted sensitivity to the 10-year gilt over the next 20 trading days is −5% or less per percentage point | Persistence: today's 20-day sensitivity continues |
+| Shares or cash | 8 | Whether the shares return less than cash over the next month | Buy and hold |
 | 60-day large fall | 7, 8 | Whether the equal-weighted basket falls 10% or more within the next 60 trading days | Persistence: flag if the basket has already fallen 10% in the last 60 trading days |
 
 ## 3. Caveats that apply to every module
@@ -40,7 +42,7 @@ Findings so far. Since July 2022, UK REIT returns show a material association wi
 
 - Licensed price data are described but not stored in this repository.
 
-- Return basis differs by module. Modules 3, 5 and 6 use price returns. Module 4 adds dividends to compute total returns for 2021–2026. The Module 7 phase-two test uses a total-return series.
+- Return basis differs by module. Modules 3, 5 and 6 use price returns. Module 4 adds dividends to compute total returns for 2021–2026. The Module 7 phase-two test and the Module 8 British Land and US REIT tests use total-return series.
 
 - The REIT panel holds companies that are still listed. Survivorship may bias results; its direction and magnitude have not been established.
 

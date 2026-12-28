@@ -6,7 +6,7 @@ This repository documents my ongoing learning and practical application of the m
 |---|---|
 | Programme | Professional Certificate in Machine Learning and Artificial Intelligence, Imperial College Business School (2026–2027) |
 | Current stage | Stage 1, Module 8 |
-| Updated | 21 December 2026 |
+| Updated | 28 December 2026 |
 
 ## 1. Purpose
 
@@ -35,10 +35,10 @@ Stage 1 builds on my Imperial Data Analytics capstone, [UK Listed Property After
 | 5 | Data splitting, bias–variance | [M05_Data_Splitting](stage1/M05_Data_Splitting/) | Complete |
 | 6 | Predictive performance measures | [M06_Performance_Evaluation](stage1/M06_Performance_Evaluation/) | Complete |
 | 7 | Oversampling, cross-validation, tuning | [M07_Oversampling_Cross_Validation](stage1/M07_Oversampling_Cross_Validation/) | Complete |
-| 8 | Nearest neighbours, hyperparameter tuning | [M08_Nearest_Neighbours_Tuning](stage1/M08_Nearest_Neighbours_Tuning/) | Analysis complete; course post pending |
+| 8 | Nearest neighbours, hyperparameter tuning | [M08_Nearest_Neighbours_Tuning](stage1/M08_Nearest_Neighbours_Tuning/) | Complete |
 | 9–11 | To follow | | |
 
-Findings to date: gilt-yield movements show a material association with UK REIT returns since July 2022. None of the tested models outperformed a zero-return benchmark for monthly returns. For 60-day warning targets, no model has shown an established improvement over persistence.
+Findings to date: gilt-yield movements show a material association with UK REIT returns since July 2022. None of the tested models outperformed a zero-return benchmark for monthly returns. For 60-day warning targets, no model has shown an established improvement over persistence. In Module 8, a tuned model did not beat simply holding British Land (2013–2026) or US REITs (2000–2026).
 
 ## 4. Stage 1 summary on the course template
 
@@ -66,7 +66,7 @@ Logistic regression on thirteen standardised features, trained with oversampling
 
 &nbsp;
 
-Module 7: a grid of 36 settings (forest depth and leaf size, logistic regression strength, oversampling ratio) compared by walk-forward cross-validation with a 60-day purge gap, choosing on MCC. Scored the leaky way instead, the same grid ranked the settings in nearly opposite order (rank correlation −0.61). Module 8: grid search over k and distance for nearest neighbours, and over the main settings of three other models, using date-ordered folds with a 30-session gap and Brier score. In both, the test period played no part in the choice. Stage 2 will use Bayesian optimisation.
+Module 7: a grid of 36 settings (forest depth and leaf size, logistic regression strength, oversampling ratio) compared by walk-forward cross-validation with a 60-day purge gap, choosing on MCC. Scored the leaky way instead, the same grid ranked the settings in nearly opposite order (rank correlation −0.61). Module 8: grid search over k and distance for nearest neighbours, and over the main settings of three other models, using date-ordered folds with a 30-session gap and Brier score; then 37 settings of logistic regression and gradient boosting for a monthly choice between holding shares and holding cash. In every case the test period played no part in the choice. Stage 2 will use Bayesian optimisation.
 
 ### 4.5 Results
 
@@ -78,6 +78,11 @@ Module 7: a grid of 36 settings (forest depth and leaf size, logistic regression
 | Module 7 holdout MCC, 2020–2026 | 0.000 (no flags raised) | 0.084 (95% interval −0.111 to 0.313) |
 | Module 8 test MCC, 2024–2026 (KNN, gilt-sensitivity target) | 0.315 | 0.118 |
 | Module 8 follow-up, June–October 2026 | 50% balanced accuracy (one class predicted) | 47% balanced accuracy |
+
+| Holding shares or cash, after costs | Tuned model | Buy and hold |
+|---|---|---|
+| Module 8, British Land, 2013–2026 | 1.7% a year | 2.2% a year |
+| Module 8, US REIT index, 2000–2026 | 9.5% a year | 9.8% a year |
 
 What can be learned: validation that respects the order of dates gives much lower scores than shuffled validation, and the more flexible the model, the bigger the gap. Oversampling moves the balance between catching falls and false alarms but adds no skill. The rate relationship after 2022 lies outside the training history, which limits any model trained on earlier years.
 
@@ -92,6 +97,7 @@ pip install -r requirements.txt
 pytest -q                                              # checks on labels, purge gaps and oversampling
 python src/make_synthetic_data.py --out data/synthetic # stand-in files, no licence needed
 python src/run_pipeline.py --data-dir data/synthetic --out outputs/synthetic --with-knn
+python src/hold_or_cash.py --data-dir data/synthetic --column CO1 --start 2010-01-01 --test-start 2020-01
 ```
 
 The synthetic run shows that the code works; its results mean nothing. To reproduce the reported figures, place your own copies of the three input files in data/private/ (names and columns in [data/README.md](data/README.md)) and run `python src/run_pipeline.py --data-dir data/private --out outputs`. The notebooks in [notebooks/](notebooks/) contain the full analysis with charts.

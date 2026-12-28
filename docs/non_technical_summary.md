@@ -1,6 +1,6 @@
 # Non-Technical Summary
 
-Working draft, 21 December 2026. Covers Stage 1. Stage 2 will be added from Module 12.
+Working draft, 28 December 2026. Covers Stage 1. Stage 2 will be added from Module 12.
 
 ## 1. The question
 
@@ -25,6 +25,10 @@ Five years of daily share prices for ten UK REITs were compared with UK governme
 - Monthly returns. None of the tested models did better than assuming a return of zero.
 
 - Warnings. In the main test, no model beat the simple rule. Over 1995 to 2020 the chosen model matched it; on 2020 to 2026 it raised no warnings at all. In Module 8 a nearest-neighbour model beat the rule on its test period, but the advantage did not hold in the months that followed.
+
+- Holding or selling. A tuned model that chose each month between property shares and cash did no better than simply holding, for British Land since 2013 and for US property companies since 2000.
+
+- Measuring risk. Since August 2022, British Land shares have fallen about 17% for each 1 percentage point rise in the gilt yield, before allowing for the wider market. This helps in deciding how much to hold. It does not say what happens next.
 
 - Testing method. In deliberate demonstrations, shuffling dates before testing made weak models look strong. When models were tested in date order, that effect disappeared.
 
