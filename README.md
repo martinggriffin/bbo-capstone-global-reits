@@ -144,7 +144,25 @@ Python 3, pandas, NumPy, scikit-learn, statsmodels, SciPy, Matplotlib, pytest, J
 
 &nbsp;
 
-The analysis, decisions and conclusions are my own. AI tools helped with drafting code and text, and results were checked against the saved notebook outputs.
+This capstone project builds on my existing research, my MSc in Real Estate Finance and Investment at the University of Reading and my professional background in finance and real estate.
+
+The research ideas, objectives, hypotheses and commercial rationale are my own. The project extends my previous academic and professional work through the application of machine learning.
+
+I use ChatGPT and Claude to assist with:
+
+- Data collection, organisation and analysis.
+- Academic literature and industry research.
+- Python coding, execution and debugging.
+- Financial calculations and statistical analysis.
+- Machine learning model development and testing.
+- Cross-checking calculations, methodologies and results.
+- Preparing and reviewing reports, spreadsheets and supporting documentation.
+
+AI supports the execution of my research. I retain responsibility for its direction, methodological decisions, interpretation of results and final conclusions.
+
+I am responsible for reviewing and validating AI-assisted outputs and for the integrity of the final research. AI-assisted findings are subject to verification against source data, reproducible calculations and appropriate benchmarks.
+
+Martin Griffin
 
 ## 11. Author
 
