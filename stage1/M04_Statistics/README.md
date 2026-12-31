@@ -1,5 +1,18 @@
 # Module 4: Statistics for Machine Learning
 
+## Current files - 31 December 2026
+
+Regression and PCA calculations are complete.
+
+- [Current calculation notebook](../../notebooks/M4_Statistics_Reconstructed_31Dec2026.ipynb)
+- [Complete executed calculation pack](../../Imperial_ML_Calculations_Through_M9_31Dec2026.zip)
+- [Current results and study definitions](../../RECONSTRUCTION_STATUS.md)
+- [Drive copy of the calculation pack](https://drive.google.com/file/d/1wNcjo7uGGZwgSm3aqCGzV7FNNUJ6PDEm/view)
+
+The original narrative below records the earlier study. Use the current results page for the 31 December calculations where the sample or definition differs.
+
+## Earlier study record
+
 Capstone, Stage 1
 
 | | |
@@ -8,7 +21,7 @@ Capstone, Stage 1
 | Module | 4 of 25: Statistics for Machine Learning |
 | Author | Martin Griffin |
 | Work dated | 21 November 2026 |
-| Status | Findings documented; notebooks to follow. Known weaknesses are listed under Limitations |
+| Status | Current calculation notebook and result pack available; original study below retained as an archive |
 
 Purpose. To measure the return, income and rate sensitivity of UK listed property, and how certain those measurements are.
 
@@ -85,6 +98,6 @@ Purpose. To measure the return, income and rate sensitivity of UK listed propert
 | File | Where | Status |
 |---|---|---|
 | Executive summary, memo and master workbook | Drive, M4 folder | Not hosted |
-| Notebooks M4_04 to M4_08 | notebooks/ | Pending upload |
+| Current notebook | [Open notebook](../../notebooks/M4_Statistics_Reconstructed_31Dec2026.ipynb) | Available |
 
 See [How this work was produced](../../README.md#10-how-this-work-was-produced).
