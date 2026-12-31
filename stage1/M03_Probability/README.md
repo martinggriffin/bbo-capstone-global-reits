@@ -93,4 +93,4 @@ Purpose. To test which probability tools hold up on UK listed property data, and
 | Executive summary (5 pages) and research report (60 pages) | Drive, M3 Probability folder | Not hosted |
 | Analysis notebook | notebooks/ | Pending upload |
 
-AI tools helped draft code and text. The analysis, checks and conclusions are the author's.
+See [How this work was produced](../../README.md#10-how-this-work-was-produced).
