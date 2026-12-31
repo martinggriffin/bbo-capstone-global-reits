@@ -8,7 +8,7 @@ Capstone, Stage 1
 | Module | 5 of 25: Generalisation Theory and the Bias–Variance Trade-Off |
 | Author | Martin Griffin |
 | Work dated | 23 November 2026 |
-| Status | Complete |
+| Status | Findings documented; two notebooks present, further supporting outputs incomplete |
 
 Purpose. To test whether the way data is split changes the answer to "does the model work?".
 
@@ -89,7 +89,7 @@ The gap between random and time-ordered results is consistent with leakage from 
 
 | File | Where | Status |
 |---|---|---|
-| M5_1_UK_REIT_Splitting.ipynb | notebooks/ | Pending upload |
-| M5_1_Property_TimeSeries_Splitting.ipynb | notebooks/ | Pending upload |
+| M5_1_UK_REIT_Splitting.ipynb | notebooks/ | Present with saved outputs; empirical rerun not performed |
+| M5_1_Property_TimeSeries_Splitting.ipynb | notebooks/ | Present with saved outputs; empirical rerun not performed |
 
 See [How this work was produced](../../README.md#10-how-this-work-was-produced).
