@@ -6,7 +6,7 @@ This repository documents my ongoing learning and practical application of the m
 |---|---|
 | Programme | Professional Certificate in Machine Learning and Artificial Intelligence, Imperial College Business School (2026–2027) |
 | Current stage | Stage 1, Module 8 |
-| Updated | 28 December 2026 |
+| Updated | 31 December 2026 |
 
 ## 1. Purpose
 
@@ -22,7 +22,7 @@ The capstone runs in two stages.
 
 &nbsp;
 
-Stage 1 builds on my Imperial Data Analytics capstone, [UK Listed Property After the Rate Reset](https://github.com/martinggriffin/UK-REIT-Data-Analytics-Portfolio) (September 2026, updated December 2026). That work found a structural break in the relationship between UK REIT returns and the 10-year gilt yield in July 2022. It is referenced here as background and is not changed by this repository.
+Stage 1 builds on my Imperial Data Analytics capstone, [UK Listed Property After the Rate Reset](https://github.com/martinggriffin/UK-REIT-Data-Analytics-Portfolio) (September 2026, updated December 2026). That work reported a structural-break estimate of 20 July 2022 in the original submission and 19 July 2022 in the December update; the estimates require reconciliation to the analysis outputs and do not establish causality. It is referenced here as background and is not changed by this repository.
 
 ## 3. Stage 1 module status
 
@@ -30,12 +30,12 @@ Stage 1 builds on my Imperial Data Analytics capstone, [UK Listed Property After
 
 | Module | Method | Page | Status |
 |---|---|---|---|
-| 3 | Probability, Monte Carlo, VaR backtests | [M03_Probability](stage1/M03_Probability/) | Complete |
-| 4 | Estimation, regression, bootstrapping | [M04_Statistics](stage1/M04_Statistics/) | Complete |
-| 5 | Data splitting, bias–variance | [M05_Data_Splitting](stage1/M05_Data_Splitting/) | Complete |
-| 6 | Predictive performance measures | [M06_Performance_Evaluation](stage1/M06_Performance_Evaluation/) | Complete |
-| 7 | Oversampling, cross-validation, tuning | [M07_Oversampling_Cross_Validation](stage1/M07_Oversampling_Cross_Validation/) | Complete |
-| 8 | Nearest neighbours, hyperparameter tuning | [M08_Nearest_Neighbours_Tuning](stage1/M08_Nearest_Neighbours_Tuning/) | Complete |
+| 3 | Probability, Monte Carlo, VaR backtests | [M03_Probability](stage1/M03_Probability/) | Findings documented; notebook to follow |
+| 4 | Estimation, regression, bootstrapping | [M04_Statistics](stage1/M04_Statistics/) | Findings documented; notebook to follow |
+| 5 | Data splitting, bias–variance | [M05_Data_Splitting](stage1/M05_Data_Splitting/) | Findings documented; supporting outputs incomplete |
+| 6 | Predictive performance measures | [M06_Performance_Evaluation](stage1/M06_Performance_Evaluation/) | Findings documented; notebook and verification outstanding |
+| 7 | Oversampling, cross-validation, tuning | [M07_Oversampling_Cross_Validation](stage1/M07_Oversampling_Cross_Validation/) | First experiment documented; second experiment notebook outstanding |
+| 8 | Nearest neighbours, hyperparameter tuning | [M08_Nearest_Neighbours_Tuning](stage1/M08_Nearest_Neighbours_Tuning/) | Findings documented; supporting outputs incomplete |
 | 9–11 | To follow | | |
 
 Findings to date: gilt-yield movements show a material association with UK REIT returns since July 2022. None of the tested models outperformed a zero-return benchmark for monthly returns. For 60-day warning targets, no model has shown an established improvement over persistence. In Module 8, a tuned model did not beat simply holding British Land (2013–2026) or US REITs (2000–2026).
@@ -54,7 +54,7 @@ UK property company shares fell sharply when interest rates rose in 2022. This p
 
 &nbsp;
 
-Daily closing prices for UK listed property companies (Yahoo Finance and EODHD, licensed and not hosted here), the FTSE 100 index, and Bank Rate and gilt yields from the Bank of England. The Module 7 panel covers 22 September 1995 to 27 August 2026. Full details, including survivorship and the thin early history, are in the [data sheet](docs/datasheet.md). The public bond yield file is in [data/](data/).
+Daily closing prices for UK listed property companies (Yahoo Finance and EODHD, licensed and not hosted here), the FTSE 100 index, and Bank Rate and gilt yields from the Bank of England. The Module 7 panel covers 22 September 1995 to 27 August 2026. Full details, including survivorship and the thin early history, are in the [data sheet](docs/datasheet.md). A compiled bond-yield series is in [data/](data/). The Bank of England is the recorded source for the UK rate series; the exact global compilation and reconciliation to original central-bank series remain unverified.
 
 ### 4.3 Model
 
@@ -66,7 +66,7 @@ Logistic regression on thirteen standardised features, trained with oversampling
 
 &nbsp;
 
-Module 7: a grid of 36 settings (forest depth and leaf size, logistic regression strength, oversampling ratio) compared by walk-forward cross-validation with a 60-day purge gap, choosing on MCC. Scored the leaky way instead, the same grid ranked the settings in nearly opposite order (rank correlation −0.61). Module 8: grid search over k and distance for nearest neighbours, and over the main settings of three other models, using date-ordered folds with a 30-session gap and Brier score; then 37 settings of logistic regression and gradient boosting for a monthly choice between holding shares and holding cash. In every case the test period played no part in the choice. Stage 2 will use Bayesian optimisation.
+Module 7: a grid of 36 settings (forest depth and leaf size, logistic regression strength, oversampling ratio) compared by walk-forward cross-validation with a 60-day purge gap, choosing on MCC. Scored the leaky way instead, the same grid ranked the settings in nearly opposite order (rank correlation −0.61). Module 8: grid search over k and distance for nearest neighbours, and over the main settings of three other models, using date-ordered folds with a 30-session gap and Brier score; then 37 settings of logistic regression and gradient boosting for a monthly choice between holding shares and holding cash. The Module 7 model selected solely using walk-forward validation was scored once on the holdout; the model selected using the leaky procedure was also scored on the same holdout for comparison. The second experiment’s holdout reuse remains to be checked. Stage 2 is not started.
 
 ### 4.5 Results
 
@@ -100,13 +100,21 @@ python src/run_pipeline.py --data-dir data/synthetic --out outputs/synthetic --w
 python src/hold_or_cash.py --data-dir data/synthetic --column CO1 --start 2010-01-01 --test-start 2020-01
 ```
 
-The synthetic run shows that the code works; its results mean nothing. To reproduce the reported figures, place your own copies of the three input files in data/private/ (names and columns in [data/README.md](data/README.md)) and run `python src/run_pipeline.py --data-dir data/private --out outputs`. The notebooks in [notebooks/](notebooks/) contain the full analysis with charts.
+Synthetic inputs are for implementation checks only; their results are not empirical evidence. To reproduce the reported figures, place your own copies of the three input files in data/private/ (names and columns in [data/README.md](data/README.md)) and run `python src/run_pipeline.py --data-dir data/private --out outputs`. Available notebooks are in [notebooks/](notebooks/); the module table identifies missing supporting evidence.
 
 ## 6. Stage 2: black-box optimisation
 
 &nbsp;
 
-To follow from Module 12: approach, query log, results by function and lessons learned.
+Not started. The following scaffold will be completed from Module 12 using the course instructions; no queries or observations are reported yet.
+
+| Field | Record |
+|---|---|
+| Objective and constraints | To be confirmed from course instructions |
+| Permitted query budget | To be confirmed |
+| Query log and acquisition method | Not started |
+| Observed response and best-so-far | Not available |
+| Reflection and next query | Not started |
 
 ## 7. Repository layout
 
@@ -118,7 +126,7 @@ notebooks/      Stage 1 module notebooks (read data from a local folder; no data
 src/            labels and features, validation, models, pipeline, synthetic data
 tests/          checks on the label definitions and leakage controls
 docs/           data sheet and model card (course templates), non-technical summary
-data/           public bond yield file and a description of the licensed inputs
+data/           compiled bond-yield file and a description of licensed inputs
 results/        charts; Stage 2 query history to follow
 ```
 
