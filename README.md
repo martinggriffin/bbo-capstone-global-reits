@@ -1,10 +1,10 @@
 # BBO Capstone: Global REITs, Government Bonds and Listed Real Estate Funds
 
-This repository documents my ongoing learning and practical application of the methods covered in the Imperial Professional Certificate in Machine Learning and Artificial Intelligence. It builds on my previous Data Analytics capstone. Each module records the technical concepts, their application to my own data, findings to date and limitations. The repository will be updated progressively as the programme advances.
+This repository documents my ongoing learning and practical application of the methods covered in the Imperial Professional Certificate in Machine Learning and Artificial Intelligence. It builds on my previous Data Analytics capstone. Each module records the technical concepts, their application to my own data, findings to date and limitations. The repository will be updated progressively as the course advances.
 
 | | |
 |---|---|
-| Programme | Professional Certificate in Machine Learning and Artificial Intelligence, Imperial College Business School (2026–2027) |
+| Course | Professional Certificate in Machine Learning and Artificial Intelligence, Imperial College Business School (2026–2027) |
 | Current stage | Stage 1, Module 8 |
 | Updated | 31 December 2026 |
 
@@ -35,7 +35,7 @@ Stage 1 builds on my Imperial Data Analytics capstone, [UK Listed Property After
 | 5 | Data splitting, bias–variance | [M05_Data_Splitting](stage1/M05_Data_Splitting/) | Findings documented; supporting outputs incomplete |
 | 6 | Predictive performance measures | [M06_Performance_Evaluation](stage1/M06_Performance_Evaluation/) | Findings documented; notebook and verification outstanding |
 | 7 | Oversampling, cross-validation, tuning | [M07_Oversampling_Cross_Validation](stage1/M07_Oversampling_Cross_Validation/) | First experiment documented; second experiment notebook outstanding |
-| 8 | Nearest neighbours, hyperparameter tuning | [M08_Nearest_Neighbours_Tuning](stage1/M08_Nearest_Neighbours_Tuning/) | Findings documented; supporting outputs incomplete |
+| 8 | Nearest neighbours, hyperparameter tuning | [M08_Nearest_Neighbours_Tuning](stage1/M08_Nearest_Neighbours_Tuning/) | Findings documented; recovered aggregate evidence hosted; empirical rerun outstanding |
 | 9–11 | To follow | | |
 
 Findings to date: gilt-yield movements show a material association with UK REIT returns since July 2022. None of the tested models outperformed a zero-return benchmark for monthly returns. For 60-day warning targets, no model has shown an established improvement over persistence. In Module 8, a tuned model did not beat simply holding British Land (2013–2026) or US REITs (2000–2026).
@@ -102,6 +102,8 @@ python src/hold_or_cash.py --data-dir data/synthetic --column CO1 --start 2010-0
 
 Synthetic inputs are for implementation checks only; their results are not empirical evidence. To reproduce the reported figures, place your own copies of the three input files in data/private/ (names and columns in [data/README.md](data/README.md)) and run `python src/run_pipeline.py --data-dir data/private --out outputs`. Available notebooks are in [notebooks/](notebooks/); the module table identifies missing supporting evidence.
 
+Verification on 31 December 2026: all nine existing tests passed. The saved-output review, bond-file consistency checks and remaining research dependencies are recorded in the [verification and evidence register](docs/verification_2026_12_31.md). Passing implementation tests does not independently reproduce the historical market results.
+
 ## 6. Stage 2: black-box optimisation
 
 &nbsp;
@@ -137,8 +139,8 @@ results/        charts; Stage 2 query history to follow
 | Required item | Where it is | Status |
 |---|---|---|
 | Code presentation: commented and easy to run | notebooks/, src/, tests/ | Stage 1 in place; Stage 2 to follow |
-| Data sheet (course template) | docs/datasheet.md | On the course template; Stage 1 complete |
-| Model card (course template) | docs/model_card.md | On the course template; Stage 1 complete |
+| Data sheet (course template) | docs/datasheet.md | Template populated; source and evidence checks remain open |
+| Model card (course template) | docs/model_card.md | Template populated; source and evidence checks remain open |
 | Non-technical write-up of process and results | docs/non_technical_summary.md | Working draft |
 | Large data sets described and linked, not hosted | data/README.md | In place |
 
