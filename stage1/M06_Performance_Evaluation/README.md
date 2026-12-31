@@ -8,7 +8,7 @@ Capstone, Stage 1
 | Module | 6 of 25: Basics of Predictive Performance Evaluation |
 | Author | Martin Griffin |
 | Work dated | 30 November and 1 December 2026 |
-| Status | Complete. Two points are pending verification (see Limitations) |
+| Status | Findings documented; notebook and verification outstanding |
 
 Purpose. To score forecasts of UK listed property with measures suited to each target, against a defined benchmark.
 
@@ -89,4 +89,4 @@ Data: quality-screened UK REIT panel from the Data Analytics capstone extension,
 | Memo (10 pages) and workbook | Drive, M6 folder | Not hosted |
 | Notebook | notebooks/ | Pending upload |
 
-AI tools helped draft code and text. The analysis, checks and conclusions are the author's.
+See [How this work was produced](../../README.md#10-how-this-work-was-produced).
