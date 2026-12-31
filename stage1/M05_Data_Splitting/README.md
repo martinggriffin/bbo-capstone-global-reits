@@ -1,5 +1,18 @@
 # Module 5: Generalisation and the Bias–Variance Trade-Off
 
+## Current files - 31 December 2026
+
+Wine and UK time-series split comparisons are complete.
+
+- [Current calculation notebook](../../notebooks/M5_Splitting_Reconstructed_31Dec2026.ipynb)
+- [Complete executed calculation pack](../../Imperial_ML_Calculations_Through_M9_31Dec2026.zip)
+- [Current results and study definitions](../../RECONSTRUCTION_STATUS.md)
+- [Drive copy of the calculation pack](https://drive.google.com/file/d/1wNcjo7uGGZwgSm3aqCGzV7FNNUJ6PDEm/view)
+
+The original narrative below records the earlier study. Use the current results page for the 31 December calculations where the sample or definition differs.
+
+## Earlier study record
+
 Capstone, Stage 1
 
 | | |
@@ -8,7 +21,7 @@ Capstone, Stage 1
 | Module | 5 of 25: Generalisation Theory and the Bias–Variance Trade-Off |
 | Author | Martin Griffin |
 | Work dated | 23 November 2026 |
-| Status | Findings documented; two notebooks present, further supporting outputs incomplete |
+| Status | Current calculation notebook and result pack available; original study below retained as an archive |
 
 Purpose. To test whether the way data is split changes the answer to "does the model work?".
 
