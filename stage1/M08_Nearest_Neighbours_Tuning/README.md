@@ -4,12 +4,12 @@ Capstone, Stage 1
 
 | | |
 |---|---|
-| Programme | Professional Certificate in Machine Learning and Artificial Intelligence, Imperial College Business School |
+| Course | Professional Certificate in Machine Learning and Artificial Intelligence, Imperial College Business School |
 | Module | 8 of 25: Nearest Neighbour Methods |
 | Author | Martin Griffin |
 | Work dated | December 2026 |
-| Updated | 28 December 2026 |
-| Status | Findings documented; supporting outputs incomplete. The 8.1 post is recorded as posted on Canvas (28 December 2026). |
+| Updated | 31 December 2026 |
+| Status | Findings documented; recovered aggregate outputs hosted and checked against the saved original notebook. Empirical rerun outstanding. The 8.1 post is recorded as posted on Canvas (28 December 2026). |
 
 Purpose. To test whether a tuned nearest-neighbour model can tell, in advance, when UK listed property will be highly sensitive to gilt yields, and whether tuning adds anything over simpler models. Three further experiments apply tuning to interest rates and inflation, to one company (British Land) and to 54 years of US property shares.
 
@@ -76,8 +76,8 @@ Set-up of experiment 1:
 | 3 | The KNN gain was small and uncertain | 3.57 percentage points of accuracy over the base rate; 95% block-bootstrap interval 0 to 10 points | The interval includes zero |
 | 4 | The skill came from rarely calling "low" | KNN found 16 of 111 low-sensitivity windows and 308 of 309 sensitive ones | 73.6% of test dates were sensitive, so the base rate alone scores 73.6% accuracy |
 | 5 | The advantage was not confirmed in the follow-up | On the next 90 dates every model had 50% balanced accuracy. KNN predicted "sensitive" every time and missed all 9 low windows | 90 dates, 5 non-overlapping |
-| 6 | Tree models did not beat the base rate | Reported in private working notes; supporting outputs not independently verified in this repository: random forest MCC 0.013; gradient boosting 0.000 on the test period | One grid each |
-| 7 | KNN ranking of companies showed limited persistence | Reported in private working notes; supporting outputs not independently verified in this repository: expanding monthly KNN regression (k = 31): top three beat the ten-name average in 14 of 22 months by 0.11 points a month on average; the bottom three averaged 0.26 points; rank correlation 0.04 | Before trading costs; 22 months |
+| 6 | Tree models did not beat the base rate | Saved original notebook output, section 11: random forest MCC 0.013; gradient boosting 0.000 on the test period. See the [evidence extract](../../docs/verification_2026_12_31.md#module-8-recovered-evidence) | One grid each |
+| 7 | KNN ranking of companies showed limited persistence | Saved original notebook output, section 12: expanding monthly KNN regression (k = 31), 22 months, top-three win rate 0.63636 (14/22), mean relative return 0.107 percentage points per month; bottom three 0.256 points; mean rank correlation 0.042424. See the [evidence extract](../../docs/verification_2026_12_31.md#module-8-recovered-evidence) | Before trading costs; 22 months |
 
 Two further checks were run on 28 December 2026, after the test result was known. They explain the result and are not new evidence for the model.
 
@@ -168,7 +168,7 @@ The same method on the FTSE Nareit equity index with dividends, tuned on 1972 to
 
 &nbsp;
 
-- The −5% per 100 basis points threshold is an explicit modelling choice. Private working notes report sensitivity tests at −3% and −7% (cited notebook section 28); the supporting output has not been independently verified in this repository.
+- The −5% per 100 basis points threshold is an explicit modelling choice. The recovered original notebook contains code for −3%, −5% and −7% bounds and vote thresholds of 0.4 to 0.8. Its saved printed table shows only the −5% bound. The other bounds have not been independently rerun and their numerical results are not claimed here. See the [evidence extract](../../docs/verification_2026_12_31.md#module-8-recovered-evidence).
 
 - Overlapping labels reduce the independent evidence; intervals use a block bootstrap.
 
@@ -192,6 +192,6 @@ The same method on the FTSE Nareit equity index with dividends, tuned on 1972 to
 | src/models.py | This repository | The KNN, logistic, forest and boosting grids and the tuning function, without data |
 | src/run_pipeline.py --with-knn | This repository | Adds a tuned KNN to the Module 7 experiment |
 | m8_british_land_37_settings.csv, m8_us_reit_37_settings.csv | results/ | Scores for every setting in experiments 3 and 4 |
-| M8_400m_Capstone.ipynb | Author's Drive | The original study of experiment 1. Not uploaded: it embeds licensed price and company data |
+| M8_400m_Capstone.ipynb | Author's saved files | Original located and reviewed on 31 December 2026. Only aggregate output extracts are hosted; embedded licensed inputs remain private |
 
 See [How this work was produced](../../README.md#10-how-this-work-was-produced).
