@@ -1,5 +1,18 @@
 # Module 3: Probability for Machine Learning
 
+## Current files - 31 December 2026
+
+Dependence, conditional probability, VaR and bootstrap calculations are complete.
+
+- [Current calculation notebook](../../notebooks/M3_Probability_Reconstructed_31Dec2026.ipynb)
+- [Complete executed calculation pack](../../Imperial_ML_Calculations_Through_M9_31Dec2026.zip)
+- [Current results and study definitions](../../RECONSTRUCTION_STATUS.md)
+- [Drive copy of the calculation pack](https://drive.google.com/file/d/1wNcjo7uGGZwgSm3aqCGzV7FNNUJ6PDEm/view)
+
+The original narrative below records the earlier study. Use the current results page for the 31 December calculations where the sample or definition differs.
+
+## Earlier study record
+
 Capstone, Stage 1
 
 | | |
@@ -8,7 +21,7 @@ Capstone, Stage 1
 | Module | 3 of 25: Probability for Machine Learning |
 | Author | Martin Griffin |
 | Work dated | 11 November 2026 |
-| Status | Findings documented; notebook to follow. Two data checks remain outstanding (see Limitations) |
+| Status | Current calculation notebook and result pack available; original study below retained as an archive |
 
 Purpose. To test which probability tools hold up on UK listed property data, and where they understate risk.
 
