@@ -1,156 +1,69 @@
-# BBO Capstone: Global REITs, Government Bonds and Listed Real Estate Funds
+# Imperial Machine Learning: Capstone Hub
 
-This repository documents my ongoing learning and practical application of the methods covered in the Imperial Professional Certificate in Machine Learning and Artificial Intelligence. It builds on my previous Data Analytics capstone. Each module records the technical concepts, their application to my own data, findings to date and limitations. The repository will be updated progressively as the course advances.
+**Martin Griffin | Current files through Module 9 | Updated 31 December 2026**
 
-| | |
+This hub brings together my current module work, calculation notebooks, reports and supporting files. The current release includes the completed M3-M8 calculation work, bond reconciliation and the Module 9 R6 teaching and research pack.
+
+## Contents
+
+1. Reports and downloads
+2. Module files
+3. Current calculation results
+4. Running the work
+5. Data and model documentation
+6. Earlier work
+7. Authorship
+
+## 1. Reports and downloads
+
+| File | Contents |
 |---|---|
-| Course | Professional Certificate in Machine Learning and Artificial Intelligence, Imperial College Business School (2026–2027) |
-| Current stage | Stage 1, Module 8 |
-| Updated | 31 December 2026 |
+| [Update report: PDF](Imperial_ML_Update_Review_Report_31Dec2026.pdf) | Cover, contents, file update and current position |
+| [Capstone checklist: Excel](Imperial_ML_Capstone_Compliance_31Dec2026.xlsx) | Cover, contents, requirement mapping, evidence and links |
+| [Calculation pack: ZIP](Imperial_ML_Calculations_Through_M9_31Dec2026.zip) | Seven executed notebooks, inputs and 63 CSV result files |
+| [Module 9 R6 report: PDF](M9_Consolidated_Rewrite_R6_31Dec2026.pdf) | Decision-tree lessons and applied case studies, with cover and contents |
+| [Module 9 R6 complete pack: ZIP](M9_Consolidated_Rewrite_R6_Complete_Pack_31Dec2026.zip) | Report, editable Word document, code, sources, charts and reconciliation |
+| [Drive calculation pack](https://drive.google.com/file/d/1wNcjo7uGGZwgSm3aqCGzV7FNNUJ6PDEm/view) | Corresponding stored calculation release |
 
-## 1. Purpose
+## 2. Module files
 
-&nbsp;
-
-The capstone runs in two stages.
-
-- **Stage 1: own-data practice (from Module 3).** Each module's methods are applied to one question: how listed real estate responds to government bond yields, and whether a model can flag a large sector fall early enough to act on. The course places Stage 1 in Modules 3 to 9, with Stage 1 activities continuing to Module 11.
-
-- **Stage 2: black-box optimisation (Modules 12 to 25).** A shared challenge set by the course: finding the maximum of unknown functions with a limited number of queries, refining the strategy each module and documenting it here.
-
-## 2. Background: Data Analytics capstone
-
-&nbsp;
-
-Stage 1 builds on my Imperial Data Analytics capstone, [UK Listed Property After the Rate Reset](https://github.com/martinggriffin/UK-REIT-Data-Analytics-Portfolio) (September 2026, updated December 2026). That work reported a structural-break estimate of 20 July 2022 in the original submission and 19 July 2022 in the December update; the estimates require reconciliation to the analysis outputs and do not establish causality. It is referenced here as background and is not changed by this repository.
-
-## 3. Stage 1 module status
-
-&nbsp;
-
-| Module | Method | Page | Status |
+| Module | Subject | Current files | Drive folder |
 |---|---|---|---|
-| 3 | Probability, Monte Carlo, VaR backtests | [M03_Probability](stage1/M03_Probability/) | Findings documented; notebook to follow |
-| 4 | Estimation, regression, bootstrapping | [M04_Statistics](stage1/M04_Statistics/) | Findings documented; notebook to follow |
-| 5 | Data splitting, bias–variance | [M05_Data_Splitting](stage1/M05_Data_Splitting/) | Findings documented; supporting outputs incomplete |
-| 6 | Predictive performance measures | [M06_Performance_Evaluation](stage1/M06_Performance_Evaluation/) | Findings documented; notebook and verification outstanding |
-| 7 | Oversampling, cross-validation, tuning | [M07_Oversampling_Cross_Validation](stage1/M07_Oversampling_Cross_Validation/) | First experiment documented; second experiment notebook outstanding |
-| 8 | Nearest neighbours, hyperparameter tuning | [M08_Nearest_Neighbours_Tuning](stage1/M08_Nearest_Neighbours_Tuning/) | Findings documented; recovered aggregate evidence hosted; empirical rerun outstanding |
-| 9–11 | To follow | | |
+| 1 | Mathematics | [Open module](https://drive.google.com/drive/folders/1yWfYpfcNNK4MSgCQtUqSQI0pe0VM9SyG) | [Drive](https://drive.google.com/drive/folders/1yWfYpfcNNK4MSgCQtUqSQI0pe0VM9SyG) |
+| 2 | Introduction to Machine Learning | [Open module](https://drive.google.com/drive/folders/126wgxLyY9bR3IMg0QZQToJ2OLwynwcZc) | [Drive](https://drive.google.com/drive/folders/126wgxLyY9bR3IMg0QZQToJ2OLwynwcZc) |
+| 3 | Probability | [Open module](stage1/M03_Probability/README.md) | [Drive](https://drive.google.com/drive/folders/1j29Tlj5AdF1bVEJFCby6rHwMbBnq-oJg) |
+| 4 | Statistics | [Open module](stage1/M04_Statistics/README.md) | [Drive](https://drive.google.com/drive/folders/1YUOP4TO3ddd9IKBtIocnLhCAE14ONPbv) |
+| 5 | Data Splitting | [Open module](stage1/M05_Data_Splitting/README.md) | [Drive](https://drive.google.com/drive/folders/1UgPoqwkezIALhEBuhGXbt99GENrvcTvp) |
+| 6 | Performance Evaluation | [Open module](stage1/M06_Performance_Evaluation/README.md) | [Drive](https://drive.google.com/drive/folders/1QIlcNtJuk9sTu_YeSjekBIcUpjS9PwV0) |
+| 7 | Oversampling and Cross-Validation | [Open module](stage1/M07_Oversampling_Cross_Validation/README.md) | [Drive](https://drive.google.com/drive/folders/17teQlhnOHX6hpHr1oTDf9-TeFX0C5CoN) |
+| 8 | Nearest Neighbours | [Open module](stage1/M08_Nearest_Neighbours_Tuning/README.md) | [Drive](https://drive.google.com/drive/folders/1jC6E9lL9Gdu7SC7Ox96HfgB5cQbCsL8Z) |
+| 9 | Decision Trees | [Open module](docs/M09_Decision_Trees.md) | [Drive](https://drive.google.com/drive/folders/1QhP0y2t2oaVoVEXuD2NglLV0i0QUP6ug) |
 
-Findings to date: gilt-yield movements show a material association with UK REIT returns since July 2022. None of the tested models outperformed a zero-return benchmark for monthly returns. For 60-day warning targets, no model has shown an established improvement over persistence. In Module 8, a tuned model did not beat simply holding British Land (2013–2026) or US REITs (2000–2026).
+## 3. Current calculation results
 
-## 4. Stage 1 summary on the course template
+[Read the current result tables and study definitions](RECONSTRUCTION_STATUS.md).
 
-&nbsp;
+The work includes probability and VaR tests (M3), regression and PCA (M4), data splitting (M5), performance evaluation (M6), oversampling and validation (M7), KNN reruns and sensitivities (M8), and decision trees (M9). Recreated calculations are the current evidence for their stated samples and methods. Earlier studies are retained separately where definitions differ.
 
-### 4.1 Non-technical explanation
+## 4. Running the work
 
-&nbsp;
+Download and extract the calculation ZIP. Open a notebook from its reconstructed_support folder so the inputs and results paths resolve. The pack contains executed notebooks; [notebooks/](notebooks/) also provides convenient code copies. Module 9 has its own complete pack and build_r6.py instructions.
 
-UK property company shares fell sharply when interest rates rose in 2022. This project asks whether that kind of fall can be seen coming. It uses thirty years of share prices for UK property companies, together with government bond yields and the FTSE 100, and trains models to flag days when the sector is likely to fall 10% or more in the following three months. Each model is tested on later years it has not seen, against a simple rule: expect a fall if one is already under way. So far no model has done reliably better than that rule. Rate conditions after 2022 differed from anything in the earlier data.
+Install the project dependencies from requirements.txt. Some analysis uses statsmodels, SciPy, Matplotlib and openpyxl in addition to the original pipeline dependencies. The existing pipeline tests remain in tests/.
 
-### 4.2 Data
+## 5. Data and model documentation
 
-&nbsp;
+- [Datasheet](docs/datasheet.md)
+- [Model card](docs/model_card.md)
+- [Nontechnical summary](docs/non_technical_summary.md)
+- [File-update record](docs/verification_2026_12_31.md)
 
-Daily closing prices for UK listed property companies (Yahoo Finance and EODHD, licensed and not hosted here), the FTSE 100 index, and Bank Rate and gilt yields from the Bank of England. The Module 7 panel covers 22 September 1995 to 27 August 2026. Full details, including survivorship and the thin early history, are in the [data sheet](docs/datasheet.md). A compiled bond-yield series is in [data/](data/). The Bank of England is the recorded source for the UK rate series; the exact global compilation and reconciliation to original central-bank series remain unverified.
+## 6. Earlier work
 
-### 4.3 Model
+Original module narratives and notebooks remain available. Each current module page links the latest calculation evidence and identifies the earlier study record. The separate [Data Analytics portfolio](https://github.com/martinggriffin/UK-REIT-Data-Analytics-Portfolio) is background work. Later course modules are outside this release.
 
-&nbsp;
+## 7. Authorship
 
-Logistic regression on thirteen standardised features, trained with oversampling inside each training fold. It was chosen over random forests on walk-forward MCC alone. Logistic regression was preferred because the data are noisy and the relationship changes over time, so a simple, stable model is the better starting point. Random forests, gradient boosting and nearest neighbours were tested as comparators. See the [model card](docs/model_card.md).
-
-### 4.4 Hyperparameter optimisation
-
-&nbsp;
-
-Module 7: a grid of 36 settings (forest depth and leaf size, logistic regression strength, oversampling ratio) compared by walk-forward cross-validation with a 60-day purge gap, choosing on MCC. Scored the leaky way instead, the same grid ranked the settings in nearly opposite order (rank correlation −0.61). Module 8: grid search over k and distance for nearest neighbours, and over the main settings of three other models, using date-ordered folds with a 30-session gap and Brier score; then 37 settings of logistic regression and gradient boosting for a monthly choice between holding shares and holding cash. The Module 7 model selected solely using walk-forward validation was scored once on the holdout; the model selected using the leaky procedure was also scored on the same holdout for comparison. The second experiment’s holdout reuse remains to be checked. Stage 2 is not started.
-
-### 4.5 Results
-
-&nbsp;
-
-| Test | Chosen model | Persistence benchmark |
-|---|---|---|
-| Module 7 walk-forward MCC, 1995–2020 | 0.199 | 0.204 |
-| Module 7 holdout MCC, 2020–2026 | 0.000 (no flags raised) | 0.084 (95% interval −0.111 to 0.313) |
-| Module 8 test MCC, 2024–2026 (KNN, gilt-sensitivity target) | 0.315 | 0.118 |
-| Module 8 follow-up, June–October 2026 | 50% balanced accuracy (one class predicted) | 47% balanced accuracy |
-
-| Holding shares or cash, after costs | Tuned model | Buy and hold |
-|---|---|---|
-| Module 8, British Land, 2013–2026 | 1.7% a year | 2.2% a year |
-| Module 8, US REIT index, 2000–2026 | 9.5% a year | 9.8% a year |
-
-What can be learned: validation that respects the order of dates gives much lower scores than shuffled validation, and the more flexible the model, the bigger the gap. Oversampling moves the balance between catching falls and false alarms but adds no skill. The rate relationship after 2022 lies outside the training history, which limits any model trained on earlier years.
-
-![Module 7 validation splits](results/m7_splits.png)
-
-## 5. How to reproduce
-
-&nbsp;
-
-```
-pip install -r requirements.txt
-pytest -q                                              # checks on labels, purge gaps and oversampling
-python src/make_synthetic_data.py --out data/synthetic # stand-in files, no licence needed
-python src/run_pipeline.py --data-dir data/synthetic --out outputs/synthetic --with-knn
-python src/hold_or_cash.py --data-dir data/synthetic --column CO1 --start 2010-01-01 --test-start 2020-01
-```
-
-Synthetic inputs are for implementation checks only; their results are not empirical evidence. To reproduce the reported figures, place your own copies of the three input files in data/private/ (names and columns in [data/README.md](data/README.md)) and run `python src/run_pipeline.py --data-dir data/private --out outputs`. Available notebooks are in [notebooks/](notebooks/); the module table identifies missing supporting evidence.
-
-Verification on 31 December 2026: all nine existing tests passed. The saved-output review, bond-file consistency checks and remaining research dependencies are recorded in the [verification and evidence register](docs/verification_2026_12_31.md). Passing implementation tests does not independently reproduce the historical market results.
-
-## 6. Stage 2: black-box optimisation
-
-&nbsp;
-
-Not started. The following scaffold will be completed from Module 12 using the course instructions; no queries or observations are reported yet.
-
-| Field | Record |
-|---|---|
-| Objective and constraints | To be confirmed from course instructions |
-| Permitted query budget | To be confirmed |
-| Query log and acquisition method | Not started |
-| Observed response and best-so-far | Not available |
-| Reflection and next query | Not started |
-
-## 7. Repository layout
-
-&nbsp;
-
-```
-stage1/         one page per module: concepts, application, findings, limitations
-notebooks/      Stage 1 module notebooks (read data from a local folder; no data inside)
-src/            labels and features, validation, models, pipeline, synthetic data
-tests/          checks on the label definitions and leakage controls
-docs/           data sheet and model card (course templates), non-technical summary
-data/           compiled bond-yield file and a description of licensed inputs
-results/        charts; Stage 2 query history to follow
-```
-
-## 8. Module 25 submission requirements
-
-&nbsp;
-
-| Required item | Where it is | Status |
-|---|---|---|
-| Code presentation: commented and easy to run | notebooks/, src/, tests/ | Stage 1 in place; Stage 2 to follow |
-| Data sheet (course template) | docs/datasheet.md | Template populated; source and evidence checks remain open |
-| Model card (course template) | docs/model_card.md | Template populated; source and evidence checks remain open |
-| Non-technical write-up of process and results | docs/non_technical_summary.md | Working draft |
-| Large data sets described and linked, not hosted | data/README.md | In place |
-
-## 9. Technologies
-
-&nbsp;
-
-Python 3, pandas, NumPy, scikit-learn, statsmodels, SciPy, Matplotlib, pytest, Jupyter and Google Colab.
-
-## 10. How this work was produced
 
 &nbsp;
 
@@ -174,7 +87,7 @@ I am responsible for reviewing and validating AI-assisted outputs and for the in
 
 Martin Griffin
 
-## 11. Author
+### Author contact
 
 &nbsp;
 
