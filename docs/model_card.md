@@ -1,6 +1,8 @@
 # Model Card: UK REIT 60-Day Large-Fall Classifier
 
-Completed on the course template (Module 25 final project templates). Draft, 21 December 2026. Covers Stage 1, Module 7. All figures re-checked against the saved outputs of M7_Capstone_Oversampling_CV.ipynb.
+Completed on the course template (Module 25 final project templates). Draft, 21 December 2026; documentation revised 31 December 2026. Covers Stage 1, Module 7. All figures re-checked against the saved outputs of M7_Capstone_Oversampling_CV.ipynb.
+
+Verification update, 31 December 2026: the existing nine implementation tests pass. The historical figures below are saved study results; they were not independently rerun on licensed inputs in this update. See the [verification register](verification_2026_12_31.md).
 
 ## 1. Model Description
 
@@ -22,7 +24,7 @@ Model Architecture: logistic regression on standardised features (scikit-learn, 
 |---|---|
 | Development period | 22 September 1995 to 4 May 2020, 6,079 days, 21.0% warning days |
 | Validation | Five expanding walk-forward folds, each separated from its training data by a 60-day purge gap |
-| Holdout | 30 July 2020 to 27 August 2026, 1,535 days, 32.8% warning days, scored once after the choice was made |
+| Holdout | 30 July 2020 to 27 August 2026, 1,535 days, 32.8% warning days; used for the selected model and the leaky comparator |
 | Benchmarks | Never flag; persistence (flag if the sector has already fallen 10% within the last 60 days) |
 
 ## 2. Performance
@@ -46,7 +48,7 @@ Walk-forward validation, development period
 
 &nbsp;
 
-Holdout, scored once
+Holdout results: selected model and benchmarks
 
 | Model | Accuracy | Sensitivity | Share flagged | MCC | 95% interval for MCC |
 |---|---|---|---|---|---|
@@ -70,9 +72,9 @@ Reading the results: in validation the chosen model matched persistence (MCC 0.1
 
 - Price returns only; dividends and trading costs are not included.
 
-- One holdout period, which covers the 2022 rate rise. A single period cannot show how the model would perform in other rate cycles.
+- The model selected solely using walk-forward validation was scored once on the holdout; the model selected using the leaky procedure was also scored on the same holdout for comparison. One holdout period covers the 2022 rate rise. A single period cannot show how the model would perform in other rate cycles.
 
-- A separate phase-two test (14 December 2026) on total returns reported a holdout MCC of 0.259 for a logistic model against 0.053 for persistence, with a 95% interval for the difference of −0.02 to +0.39. That notebook has not been located for re-checking, so the result is not relied on here.
+- A separate phase-two test (14 December 2026) on total returns reported a holdout MCC of 0.259 for a logistic model against 0.053 for persistence, with a 95% interval for the difference of −0.02 to +0.39. That notebook has not been located for re-checking, so the result is not relied on here. Whether the phase-two experiment reused the holdout remains unverified; it must not be treated as an independent test.
 
 ## 4. Trade-offs
 

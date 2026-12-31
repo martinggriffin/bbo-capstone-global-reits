@@ -1,6 +1,6 @@
 # Data
 
-The modelling data come from licensed price feeds, which do not allow redistribution. This folder holds only the public bond yield file and a description of the licensed inputs, so that a user with their own data access can rebuild them. Full details are in the [data sheet](../docs/datasheet.md).
+The modelling data come from licensed price feeds, which do not allow redistribution. This folder holds the compiled bond-yield file and a description of the licensed inputs, so that a user with their own data access can rebuild them. Full details are in the [data sheet](../docs/datasheet.md).
 
 ## 1. Files in this folder
 
@@ -8,7 +8,7 @@ The modelling data come from licensed price feeds, which do not allow redistribu
 
 | File | Contents | Source |
 |---|---|---|
-| government_bond_yields_monthly.csv | 10- and 5-year government bond yields for six markets, month end, January 1990 to November 2026 | Central banks and finance ministries (see the cover page) |
+| government_bond_yields_monthly.csv | 10- and 5-year government bond yields for six markets, month end, January 1990 to November 2026 | Recorded central banks and finance ministries (see the cover page); reconciliation outstanding |
 | government_bond_yields_monthly.md | Cover page and caveats for the file above | |
 | Government_Bond_Yields_Monthly.xlsx | The same data with cover, sources and caveats sheets | |
 
@@ -24,7 +24,7 @@ Place these in data/private/, which is excluded from the repository by .gitignor
 | long_history_UK_rates_daily.csv | Date, y10 (10-year gilt yield, %), short (Bank Rate, %) | [Bank of England Database](https://www.bankofengland.co.uk/boeapps/database/) |
 | UK_equity_index_daily.csv | Date, ^FTSE (FTSE 100 index level) | Yahoo Finance |
 
-The Bank of England rates are public and could be published; they are kept with the other inputs so the three files stay consistent.
+The Bank of England is the recorded source for UK gilt yields and Bank Rate. The daily rate inputs are kept with the other inputs so the three files stay consistent. The separate script pull_global_bonds.py downloads EODHD yields; the workbook names build_global_bonds.py. The actual build procedure for the compiled monthly CSV and reconciliation to original central-bank series remain unverified.
 
 Module 8 notebooks read these further files from the same folder.
 

@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| Programme | Professional Certificate in Machine Learning and Artificial Intelligence, Imperial College Business School |
+| Course | Professional Certificate in Machine Learning and Artificial Intelligence, Imperial College Business School |
 | Author | Martin Griffin |
-| Updated | 28 December 2026 |
-| Status | Modules 3 to 8 complete; later Stage 1 modules to follow |
+| Updated | 31 December 2026 |
+| Status | Modules 3 to 8 documented; evidence status shown below; later Stage 1 modules to follow |
 
 Question. Can a model give usable warning of a large fall in UK listed property, and how strongly are sector returns associated with government bond yields?
 
@@ -17,12 +17,14 @@ Findings so far. Since July 2022, UK REIT returns show a material association wi
 
 | Module | Method | Page | Status |
 |---|---|---|---|
-| 3 | Probability, Monte Carlo, VaR backtests | [M03_Probability](M03_Probability/) | Complete |
-| 4 | Estimation, regression, bootstrapping | [M04_Statistics](M04_Statistics/) | Complete |
-| 5 | Data splitting, bias–variance | [M05_Data_Splitting](M05_Data_Splitting/) | Complete |
-| 6 | Predictive performance measures | [M06_Performance_Evaluation](M06_Performance_Evaluation/) | Complete |
-| 7 | Oversampling, cross-validation, tuning | [M07_Oversampling_Cross_Validation](M07_Oversampling_Cross_Validation/) | Complete |
-| 8 | Nearest neighbours, hyperparameter tuning | [M08_Nearest_Neighbours_Tuning](M08_Nearest_Neighbours_Tuning/) | Complete |
+| 3 | Probability, Monte Carlo, VaR backtests | [M03_Probability](M03_Probability/) | Findings documented; notebook to follow |
+| 4 | Estimation, regression, bootstrapping | [M04_Statistics](M04_Statistics/) | Findings documented; notebooks to follow |
+| 5 | Data splitting, bias–variance | [M05_Data_Splitting](M05_Data_Splitting/) | Two notebooks present; further supporting outputs incomplete |
+| 6 | Predictive performance measures | [M06_Performance_Evaluation](M06_Performance_Evaluation/) | Notebook and methodological verification outstanding |
+| 7 | Oversampling, cross-validation, tuning | [M07_Oversampling_Cross_Validation](M07_Oversampling_Cross_Validation/) | First experiment documented; second experiment verification outstanding |
+| 8 | Nearest neighbours, hyperparameter tuning | [M08_Nearest_Neighbours_Tuning](M08_Nearest_Neighbours_Tuning/) | Recovered aggregate evidence hosted; empirical rerun outstanding |
+
+See the [verification and evidence register](../docs/verification_2026_12_31.md) for completed checks and unresolved source dependencies.
 
 ## 2. Targets used across the modules
 

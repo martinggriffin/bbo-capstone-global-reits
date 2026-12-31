@@ -1,13 +1,13 @@
 # Datasheet: UK Listed Property, Gilt Yields and the FTSE 100
 
-Completed on the course template (Module 25 final project templates). Draft, 21 December 2026. Covers Stage 1. Answers are limited to what the author can confirm; gaps are stated.
+Completed on the course template (Module 25 final project templates). Draft, 21 December 2026; documentation revised 31 December 2026. Covers Stage 1. Answers are limited to what the author can confirm; gaps are stated.
 
 &nbsp;
 
 | | |
 |---|---|
 | Data used in | Modules 3 to 8 of the capstone. The Module 7 and 8 figures in this repository were re-checked against the saved notebook outputs |
-| Files in this repository | data/government_bond_yields_monthly.csv (public sources). Licensed price files are not included |
+| Files in this repository | data/government_bond_yields_monthly.csv (compiled series; source reconciliation outstanding). Licensed price files are not included |
 | Code that reads the data | src/run_pipeline.py, src/labels.py |
 
 ## 1. Motivation
@@ -39,7 +39,7 @@ How many instances are there?
 | Panel | Rows | Period | Used in |
 |---|---|---|---|
 | Main panel, ten UK REITs | 1,260 days | June 2021 to June 2026 | Modules 3 to 5, Module 8 |
-| Long history, sector index | 7,986 days | 3 December 1993 to 20 November 2026 | Modules 6 and 7 |
+| Long history, sector index (reported; verification against input outstanding) | 7,986 days | 3 December 1993 to 20 November 2026 | Modules 6 and 7 |
 | Module 7 modelling panel | 7,674 days | 22 September 1995 to 27 August 2026 | Module 7 (first year lost to 252-day windows; last 60 days lack a full label window) |
 | British Land and nine other UK REITs, total return | 383 monthly decisions for British Land | November 1994 to September 2026 | Module 8 |
 | US REIT index, total return | 646 monthly decisions | December 1972 to September 2026 | Module 8 |
@@ -70,7 +70,7 @@ How was the data acquired?
 | Company closing prices | Yahoo Finance and EODHD (licensed market data) |
 | FTSE 100 index | Yahoo Finance |
 | Gilt yields and Bank Rate | Bank of England Statistical Interactive Database |
-| Other government bond yields | US Treasury via the Federal Reserve, European Central Bank, Ministry of Finance Japan, Bank of Canada, Reserve Bank of Australia |
+| Other government bond yields | Recorded sources: US Treasury via the Federal Reserve, European Central Bank, Ministry of Finance Japan, Bank of Canada, Reserve Bank of Australia; compilation and reconciliation to originals remain unverified |
 
 &nbsp;
 
@@ -148,7 +148,7 @@ Investment or trading decisions. The data have no trading costs, no point-in-tim
 
 How has the dataset already been distributed?
 
-Only the public monthly bond yield file is in this repository. The licensed price files are not distributed. data/README.md gives the file names, columns and sources so that a user with their own data access can rebuild them, and src/make_synthetic_data.py creates stand-in files for testing the code.
+Only the compiled monthly bond yield file is in this repository; exact build provenance and reconciliation to original source series remain unverified. The licensed price files are not distributed. data/README.md gives the file names, columns and sources so that a user with their own data access can rebuild them, and src/make_synthetic_data.py creates stand-in files for testing the code.
 
 &nbsp;
 

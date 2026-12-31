@@ -42,7 +42,7 @@ Purpose. To test whether oversampling and cross-validation, applied with leakage
 | Fall calculation | The lowest close over the next 60 trading days compared with today's close. This catches a fall at any point in the window, not only on day 60 |
 | Benchmarks | Never-flag; persistence (flag if the lowest close over the last 60 days was 10% or more below the close 60 days earlier) |
 | Data | UK listed property sector index, 22 September 1995 to 27 August 2026 (7,674 days; licensed prices, not hosted), FTSE 100, Bank of England rates. An average of 1.9 companies a day in the 1990s, rising to 9.9 in the 2020s |
-| Validation | Five walk-forward folds on 22 September 1995 to 4 May 2020 with a 60-day purge gap; holdout 30 July 2020 to 27 August 2026 (1,535 days) scored once; block-bootstrap intervals. The code checks the purge gaps |
+| Validation | Five walk-forward folds on 22 September 1995 to 4 May 2020 with a 60-day purge gap; holdout 30 July 2020 to 27 August 2026 (1,535 days), used for selected-model and leaky-comparator evaluation; block-bootstrap intervals. The code checks the purge gaps |
 
 Two experiments are reported. Experiment 1 tested the oversampling plan on the price-return panel. Experiment 2 (phase two, 14 December 2026) compared several model types on a total-return series with rate features.
 
@@ -78,7 +78,7 @@ Two experiments are reported. Experiment 1 tested the oversampling plan on the p
 
 - One holdout period.
 
-- Experiment 1's holdout was scored once, after the model was chosen. Whether Experiment 2 reused the same holdout dates is pending verification, because that notebook has not been located. Until confirmed, Experiment 2's holdout should not be treated as independent.
+- The model selected solely using walk-forward validation was scored once on the holdout; the model selected using the leaky procedure was also scored on the same holdout for comparison. Whether Experiment 2 reused the same holdout dates is pending verification, because that notebook has not been located. Until confirmed, Experiment 2's holdout should not be treated as independent.
 
 - No trading costs in any de-risking test.
 
@@ -90,8 +90,8 @@ Two experiments are reported. Experiment 1 tested the oversampling plan on the p
 
 | File | Where | Status |
 |---|---|---|
-| M7_Capstone_Oversampling_CV.ipynb | notebooks/ | Ready to upload, with charts. Reads licensed files from a local folder; contains no data |
+| M7_Capstone_Oversampling_CV.ipynb | notebooks/ | Present with saved charts and outputs. Reads licensed files from a local folder; empirical rerun not performed. |
 | src/run_pipeline.py | This repository | The Experiment 1 method as a script, with tests |
 | Phase-two notebook | Not located | To find and re-check |
 
-AI tools helped draft code and text. The analysis, checks and conclusions are the author's.
+See [How this work was produced](../../README.md#10-how-this-work-was-produced).
