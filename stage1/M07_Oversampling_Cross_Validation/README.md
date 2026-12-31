@@ -90,7 +90,7 @@ Two experiments are reported. Experiment 1 tested the oversampling plan on the p
 
 | File | Where | Status |
 |---|---|---|
-| M7_Capstone_Oversampling_CV.ipynb | notebooks/ | Notebook with charts; repository upload status to be checked. Reads licensed files from a local folder; contains no data |
+| M7_Capstone_Oversampling_CV.ipynb | notebooks/ | Present with saved charts and outputs. Reads licensed files from a local folder; empirical rerun not performed. |
 | src/run_pipeline.py | This repository | The Experiment 1 method as a script, with tests |
 | Phase-two notebook | Not located | To find and re-check |
 
