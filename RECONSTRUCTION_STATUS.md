@@ -12,7 +12,7 @@
 
 The course is currently at **Module 9**. This review covers work through Modules 1-9 only. Future modules, Stage 2 and final-certificate completion are not current outstanding tasks.
 
-Seven calculation notebooks have been executed successfully: reconstructions for Modules 3-7, a Module 8 rerun and bond-file reconciliation. Public copies contain code only. Executed copies, inputs, numerical CSV tables and the assurance report are retained in the private Drive pack. The earlier module narratives are historical records; the current results and qualifications below take precedence where they differ.
+Seven calculation notebooks have been executed successfully: reconstructions for Modules 3-7, a Module 8 rerun and bond-file reconciliation. Standalone notebook copies contain code; the published calculation ZIP and matching Drive pack contain executed copies, inputs and numerical tables. Current module pages use the definitions below. Superseded notebook and narrative copies have been removed from the active release.
 
 The reconstructions use the recovered ten-company price snapshot, 22 June 2021 to 18 June 2026 (1,260 prices; 1,259 returns), unless a table states otherwise. Module 8 also uses its recorded extension and ETF inputs. Fresh calculations do not establish the original model-selection history or manufacture missing data provenance.
 
@@ -55,7 +55,7 @@ The reconstructions use the recovered ten-company price snapshot, 22 June 2021 t
 
 ## Execution and use
 
-The private pack contains inputs/, supporting_results/, M8_400m_results/ and executed notebooks. Unzip, open a notebook from the pack root, and run cells in order with numpy, pandas, scipy, statsmodels, scikit-learn, matplotlib and openpyxl installed. Public notebooks use the same paths; supply the authorised private inputs. Source outputs were cleared before fresh execution. The execution engine ran code cells sequentially in a fresh Python namespace because local Jupyter kernel sockets were unavailable.
+The current pack contains inputs/, supporting_results/, M8_400m_results/, executed notebooks and run_all.py. Follow [RUN_GUIDE.md](RUN_GUIDE.md) for exact setup and outputs. Source outputs are cleared before execution. Each notebook runs sequentially in a fresh Python process; the logs identify actual execution.
 
 These are calculations for academic research. This status is not an Imperial assessment or certificate-completion statement.
 

@@ -1,68 +1,61 @@
 # Imperial Machine Learning: Capstone Hub
 
-**Martin Griffin | Current files through Module 9 | Updated 31 December 2026**
+**Martin Griffin | Current release through Module 9 | 31 December 2026**
 
-This hub brings together my current module work, calculation notebooks, reports and supporting files. The current release includes the completed M3-M8 calculation work, bond reconciliation and the Module 9 R6 teaching and research pack.
+## Research Question
+
+Can machine learning improve the identification of relative value and financial resilience across UK listed REITs in a higher-rate environment, compared with conventional investment and credit models, UK government bonds and sterling corporate bonds?
+
+The current module studies test parts of this question: rate dependence, downside labels, data splitting, predictive performance, validation and decision trees. They do not yet constitute the complete UK10 relative-value and funding model described in the research plan. Global and US observations are comparators, not a separate active research scope.
 
 ## Contents
 
-1. Reports and downloads
-2. Module files
-3. Current calculation results
-4. Running the work
-5. Data and model documentation
-6. Earlier work
-7. Authorship
+1. Current downloads
+2. Module studies
+3. Findings and limitations
+4. Reproduction
+5. Documentation
+6. Authorship
 
-## 1. Reports and downloads
+## 1. Current Downloads
 
-| File | Contents |
+| File | Purpose |
 |---|---|
-| [Update report: PDF](Imperial_ML_Update_Review_Report_31Dec2026.pdf) | Cover, contents, file update and current position |
-| [Capstone checklist: Excel](Imperial_ML_Capstone_Compliance_31Dec2026.xlsx) | Cover, contents, requirement mapping, evidence and links |
-| [Calculation pack: ZIP](Imperial_ML_Calculations_Through_M9_31Dec2026.zip) | Seven executed notebooks, inputs and 63 CSV result files |
-| [Module 9 R6 report: PDF](M9_Consolidated_Rewrite_R6_31Dec2026.pdf) | Decision-tree lessons and applied case studies, with cover and contents |
-| [Module 9 R6 complete pack: ZIP](M9_Consolidated_Rewrite_R6_Complete_Pack_31Dec2026.zip) | Report, editable Word document, code, sources, charts and reconciliation |
-| [Drive calculation pack](https://drive.google.com/file/d/1wNcjo7uGGZwgSm3aqCGzV7FNNUJ6PDEm/view) | Corresponding stored calculation release |
+| [Current update report](Imperial_ML_Update_Review_Report_31Dec2026.pdf) | What changed, what was removed and the actual checks |
+| [Current compliance and file register](Imperial_ML_Capstone_Compliance_31Dec2026.xlsx) | Cover, contents, evidence, checks and outstanding items |
+| [Current calculation pack](Imperial_ML_Calculations_Through_M9_31Dec2026.zip) | Seven notebooks, exact inputs, current outputs, run script and tested environment |
+| [Module 9 teaching report](M9_Consolidated_Rewrite_R6_31Dec2026.pdf) | Decision trees and applied examples |
+| [Module 9 calculation and teaching pack](M9_Consolidated_Rewrite_R6_Complete_Pack_31Dec2026.zip) | Report, source data, build code and reproduced results |
+| [Hub Update Prompt](docs/Hub_Update_Prompt.md) | Reusable update and verification procedure |
 
-## 2. Module files
+## 2. Module Studies
 
-| Module | Subject | Current files | Drive folder |
-|---|---|---|---|
-| 1 | Mathematics | [Open module](https://drive.google.com/drive/folders/1yWfYpfcNNK4MSgCQtUqSQI0pe0VM9SyG) | [Drive](https://drive.google.com/drive/folders/1yWfYpfcNNK4MSgCQtUqSQI0pe0VM9SyG) |
-| 2 | Introduction to Machine Learning | [Open module](https://drive.google.com/drive/folders/126wgxLyY9bR3IMg0QZQToJ2OLwynwcZc) | [Drive](https://drive.google.com/drive/folders/126wgxLyY9bR3IMg0QZQToJ2OLwynwcZc) |
-| 3 | Probability | [Open module](stage1/M03_Probability/README.md) | [Drive](https://drive.google.com/drive/folders/1j29Tlj5AdF1bVEJFCby6rHwMbBnq-oJg) |
-| 4 | Statistics | [Open module](stage1/M04_Statistics/README.md) | [Drive](https://drive.google.com/drive/folders/1YUOP4TO3ddd9IKBtIocnLhCAE14ONPbv) |
-| 5 | Data Splitting | [Open module](stage1/M05_Data_Splitting/README.md) | [Drive](https://drive.google.com/drive/folders/1UgPoqwkezIALhEBuhGXbt99GENrvcTvp) |
-| 6 | Performance Evaluation | [Open module](stage1/M06_Performance_Evaluation/README.md) | [Drive](https://drive.google.com/drive/folders/1QIlcNtJuk9sTu_YeSjekBIcUpjS9PwV0) |
-| 7 | Oversampling and Cross-Validation | [Open module](stage1/M07_Oversampling_Cross_Validation/README.md) | [Drive](https://drive.google.com/drive/folders/17teQlhnOHX6hpHr1oTDf9-TeFX0C5CoN) |
-| 8 | Nearest Neighbours | [Open module](stage1/M08_Nearest_Neighbours_Tuning/README.md) | [Drive](https://drive.google.com/drive/folders/1jC6E9lL9Gdu7SC7Ox96HfgB5cQbCsL8Z) |
-| 9 | Decision Trees | [Open module](docs/M09_Decision_Trees.md) | [Drive](https://drive.google.com/drive/folders/1QhP0y2t2oaVoVEXuD2NglLV0i0QUP6ug) |
+[Open the module index](stage1/README.md). The current calculation notebooks are indexed in [notebooks/README.md](notebooks/README.md). Original course submissions are retained as source evidence on Drive; they are not interchangeable with the current recreated research studies.
 
-## 3. Current calculation results
+## 3. Findings and Limitations
 
-[Read the current result tables and study definitions](RECONSTRUCTION_STATUS.md).
+[Current results](RECONSTRUCTION_STATUS.md) record exact samples, methods and result tables. M3-M7 use a ten-company daily price snapshot from 22 June 2021 to 18 June 2026. M8 uses the recorded extension and ETF inputs; M9 uses its separate issuer-month panel. Price-return studies, total-return comparisons and different target horizons must not be combined as one experiment.
 
-The work includes probability and VaR tests (M3), regression and PCA (M4), data splitting (M5), performance evaluation (M6), oversampling and validation (M7), KNN reruns and sensitivities (M8), and decision trees (M9). Recreated calculations are the current evidence for their stated samples and methods. Earlier studies are retained separately where definitions differ.
+The recreated M7 selected model has test MCC -0.0861 against 0 for its majority baseline. M8's test MCC of 0.315 does not persist in the follow-up (balanced accuracy 0.500). The M9 tree has Brier loss 0.215315; the retained trailing-decline comparator is lower at 0.199650. These results do not establish a stable predictive advantage.
 
-## 4. Running the work
+Original bond-series provenance, historical universe membership/dividend adjustments and some earlier experiment histories remain unresolved. Current documentation identifies these limitations instead of implying that recreated outputs resolve them.
 
-Download and extract the calculation ZIP. Open a notebook from its reconstructed_support folder so the inputs and results paths resolve. The pack contains executed notebooks; [notebooks/](notebooks/) also provides convenient code copies. Module 9 has its own complete pack and build_r6.py instructions.
+## 4. Reproduction
 
-Install the project dependencies from requirements.txt. Some analysis uses statsmodels, SciPy, Matplotlib and openpyxl in addition to the original pipeline dependencies. The existing pipeline tests remain in tests/.
+Follow [RUN_GUIDE.md](RUN_GUIDE.md). It specifies the tested Python version, exact dependencies, extraction location, run commands and expected outputs. A code-only repository notebook must be run with the matching input pack; the pack contains those inputs. The source pipeline tests exercise implementation behaviour separately from empirical performance.
 
-## 5. Data and model documentation
+## 5. Documentation
 
-- [Datasheet](docs/datasheet.md)
-- [Model card](docs/model_card.md)
-- [Nontechnical summary](docs/non_technical_summary.md)
-- [File-update record](docs/verification_2026_12_31.md)
+- [Current datasheet](docs/datasheet.md)
+- [Current model card](docs/model_card.md)
+- [Current nontechnical summary](docs/non_technical_summary.md)
+- [Release-check record](docs/verification_2026_12_31.md)
+- [Capstone Drive folder](https://drive.google.com/drive/folders/1g8sv8XWYZ3_8-v3QfvxB2wkOTehvk_di)
 
-## 6. Earlier work
+Only current deliverables are linked here. Superseded file copies are removed from the active release; distinct input evidence and original coursework are identified by their role. Repository commit history is retained for traceability.
 
-Original module narratives and notebooks remain available. Each current module page links the latest calculation evidence and identifies the earlier study record. The separate [Data Analytics portfolio](https://github.com/martinggriffin/UK-REIT-Data-Analytics-Portfolio) is background work. Later course modules are outside this release.
+## 6. Authorship
 
-## 7. Authorship
 
 
 &nbsp;
