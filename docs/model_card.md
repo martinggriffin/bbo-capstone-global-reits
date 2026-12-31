@@ -2,6 +2,8 @@
 
 Completed on the course template (Module 25 final project templates). Draft, 21 December 2026; documentation revised 31 December 2026. Covers Stage 1, Module 7. All figures re-checked against the saved outputs of M7_Capstone_Oversampling_CV.ipynb.
 
+Verification update, 31 December 2026: the existing nine implementation tests pass. The historical figures below are saved study results; they were not independently rerun on licensed inputs in this update. See the [verification register](verification_2026_12_31.md).
+
 ## 1. Model Description
 
 &nbsp;
@@ -46,7 +48,7 @@ Walk-forward validation, development period
 
 &nbsp;
 
-Holdout: selected model and leaky comparator
+Holdout results: selected model and benchmarks
 
 | Model | Accuracy | Sensitivity | Share flagged | MCC | 95% interval for MCC |
 |---|---|---|---|---|---|
