@@ -8,7 +8,7 @@ Capstone, Stage 1
 | Module | 3 of 25: Probability for Machine Learning |
 | Author | Martin Griffin |
 | Work dated | 11 November 2026 |
-| Status | Complete. Two data checks remain outstanding (see Limitations) |
+| Status | Findings documented; notebook to follow. Two data checks remain outstanding (see Limitations) |
 
 Purpose. To test which probability tools hold up on UK listed property data, and where they understate risk.
 
