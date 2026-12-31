@@ -1,5 +1,10 @@
 # Datasheet: UK Listed Property, Gilt Yields and the FTSE 100
 
+## Current file update - 31 December 2026
+
+The hub now includes seven completed calculation notebooks and the Module 9 R6 report and full pack. [Current results](../RECONSTRUCTION_STATUS.md) give the definitions and output summaries for the latest calculations. [Module 9](M09_Decision_Trees.md) records the decision-tree study. The earlier study documentation below is retained with its original samples and definitions.
+
+
 Completed on the course template (Module 25 final project templates). Draft, 21 December 2026; documentation revised 31 December 2026. Covers Stage 1. Answers are limited to what the author can confirm; gaps are stated.
 
 &nbsp;

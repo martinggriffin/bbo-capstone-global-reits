@@ -1,5 +1,10 @@
 # Non-Technical Summary
 
+## Current file update - 31 December 2026
+
+The hub now includes seven completed calculation notebooks and the Module 9 R6 report and full pack. [Current results](../RECONSTRUCTION_STATUS.md) give the definitions and output summaries for the latest calculations. [Module 9](M09_Decision_Trees.md) records the decision-tree study. The earlier study documentation below is retained with its original samples and definitions.
+
+
 Documentation updated, 31 December 2026. Covers Stage 1. Stage 2 will be added from Module 12.
 
 ## 1. The question

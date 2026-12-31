@@ -1,5 +1,10 @@
 # Model Card: UK REIT 60-Day Large-Fall Classifier
 
+## Current file update - 31 December 2026
+
+The hub now includes seven completed calculation notebooks and the Module 9 R6 report and full pack. [Current results](../RECONSTRUCTION_STATUS.md) give the definitions and output summaries for the latest calculations. [Module 9](M09_Decision_Trees.md) records the decision-tree study. The earlier study documentation below is retained with its original samples and definitions.
+
+
 Completed on the course template (Module 25 final project templates). Draft, 21 December 2026; documentation revised 31 December 2026. Covers Stage 1, Module 7. All figures re-checked against the saved outputs of M7_Capstone_Oversampling_CV.ipynb.
 
 Verification update, 31 December 2026: the existing nine implementation tests pass. The historical figures below are saved study results; they were not independently rerun on licensed inputs in this update. See the [verification register](verification_2026_12_31.md).
