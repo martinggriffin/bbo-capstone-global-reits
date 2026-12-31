@@ -7,8 +7,8 @@
 | Period | January 1990 to November 2026 |
 | Unit | Per cent a year, month-end value |
 | Prepared | 21 December 2026, Martin Griffin |
-| Status | Compiled file present in repository. Values, source series, units and coverage pending reconciliation to original sources. |
-| Use in the capstone | Rate driver for listed property in Modules 3–8; global extension from Module 8 |
+| Status | Compiled file present in repository. All 443 dates and 12 yield columns reconcile internally between CSV and Excel; original source-series authentication remains outstanding. |
+| Use in the capstone | Rate reference and reconciliation through Module 9; global columns are comparative context |
 
 ## 1. Columns
 
@@ -57,4 +57,8 @@ The repository includes a compiled monthly bond-yield series. The Bank of Englan
 
 - Sources to confirm. Each series should be checked against the source's own published figures before it is relied on.
 
-- REIT returns are kept out of this file because they come from licensed price data. Confirm provenance and applicable redistribution terms for the compiled yields before further reuse.
+- REIT returns are supplied separately in the calculation pack. This file contains only the stored monthly yield series. Original source-series and build verification remain outstanding.
+
+## Current Reconciliation
+
+The current bond notebook compares the CSV and workbook explicitly and records all 13 column checks. A separate 59-month comparison to the saved daily UK snapshot differs by up to 0.1565 percentage points (10-year) and 0.0958 (5-year). This is an unresolved series/date reconciliation, not proof that either source is correct. See the current calculation pack and run guide.
