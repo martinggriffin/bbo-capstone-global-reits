@@ -8,7 +8,7 @@ Capstone, Stage 1
 | Module | 4 of 25: Statistics for Machine Learning |
 | Author | Martin Griffin |
 | Work dated | 21 November 2026 |
-| Status | Complete. Known weaknesses are listed under Limitations |
+| Status | Findings documented; notebooks to follow. Known weaknesses are listed under Limitations |
 
 Purpose. To measure the return, income and rate sensitivity of UK listed property, and how certain those measurements are.
 
