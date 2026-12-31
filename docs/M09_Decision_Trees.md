@@ -19,7 +19,7 @@ Martin Griffin | Imperial Machine Learning | 31 December 2026
 
 ## 2. Teaching coverage
 
-The R6 report covers confusion matrices, splits, entropy, Gini impurity, stopping conditions, recursive construction, Python implementation, pruning, credit and churn, followed by five extensions. R5 technical work remains the supporting archive. R6's recorded internal teaching assessment is 97/100.
+The R6 report covers confusion matrices, splits, entropy, Gini impurity, stopping conditions, recursive construction, Python implementation, pruning, credit and churn, followed by five extensions. The source pack distinguishes newly executed calculations from retained teaching comparisons in EVIDENCE_MAP.md.
 
 ## 3. Results
 

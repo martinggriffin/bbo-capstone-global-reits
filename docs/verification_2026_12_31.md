@@ -1,19 +1,14 @@
-# Hub File Update - 31 December 2026
+# Current Release Checks
+
+Martin Griffin | Imperial Machine Learning | 31 December 2026, 13:59 GMT
 
 ## Contents
+1. Content corrections
+2. Executed checks
+3. Final synchronization
 
-1. Release contents
-2. File verification
-3. Research notes
+The current release replaces stale narratives, indexes, run instructions and superseded notebook/result copies. See the [scrub report](../Imperial_ML_Update_Review_Report_31Dec2026.pdf) and [Excel register](../Imperial_ML_Capstone_Compliance_31Dec2026.xlsx).
 
-## 1. Release contents
+Seven notebook runs passed in a clean Python 3.12.16 environment. All 63 numerical tables reproduced within rtol 1e-8 and atol 1e-10, excluding measured runtime columns. The M9 build verified eight input hashes and reproduced its specified main results. Thirteen tests passed, including four release controls. `python validate_release.py` verifies current relative links, the pinned Excel dependency and 138 ZIP manifest entries.
 
-Seven calculation notebooks, the complete executed calculation pack, Module 9 R6 report and research pack, an updated module index, and the PDF/Excel review files. Existing course and research records are retained.
-
-## 2. File verification
-
-The seven new notebook files were committed to main in 4c4ebb8c92fe42cda966e609c3372359d09671c8. The Drive calculation ZIP is 2,017,177 bytes with SHA-256 07e6231a5e01a7bd4d7c995b19d887e9c88300704b0a23eeb2dd6c18bdf130eb, matched to the local pack. The final release manifest records the remaining file checks after publication.
-
-## 3. Research notes
-
-The numerical findings retain their documented methods, samples and limitations. File publication is separate from verifying a course submission. These research notes do not prevent the current file update.
+These are content and calculation checks. The [final timestamped confirmation](https://drive.google.com/file/d/1xrRR3slT9G3mjNBm27BaNnJifOFhcNAU/view) and [manifest folder](https://drive.google.com/drive/folders/1p360fosmpKvDjYrMNiz2QapaLHco3agD) record the actual published commit and Drive readback. Original source lineage and course submission status remain separate, as specified in the checklist.

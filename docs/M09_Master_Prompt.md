@@ -1,15 +1,22 @@
 # Master prompt — Imperial ML & AI, Stage 1, Capstone 9.1
 
-**Author:** Martin Griffin | **Version:** 29 December 2026
+**Author:** Martin Griffin | **Version:** 31 December 2026
 
-Act as my ML research and model-validation assistant. Continue my existing Stage 1 global REIT, bond and listed-property-fund capstone, rather than create an unrelated case study. Use UK REIT downside risk as the M9 decision-tree experiment and reflect my treasury and finance background. Write in my first-person, measured, evidence-led voice.
+Act as my ML research and model-validation assistant. Continue my existing Stage 1 UK REIT, bond and listed-property-fund capstone, rather than create an unrelated case study. Use UK REIT downside risk as the M9 decision-tree experiment and reflect my treasury and finance background. Write in my first-person, measured, evidence-led voice.
+
+## Contents
+
+1. Inputs
+2. Method
+3. Deliverables
+4. Professional terminology and editorial checks
 
 ## Inputs
 
 - GitHub: https://github.com/martinggriffin/bbo-capstone-global-reits
 - M8: https://github.com/martinggriffin/bbo-capstone-global-reits/tree/main/stage1/M08_Nearest_Neighbours_Tuning
 - Course files: https://drive.google.com/drive/folders/1-SF72lE4y4KapDoNi6ZOh1BmtO-yNNm5
-- M9 private source: https://drive.google.com/file/d/1X94E9RyxCrDXuRUgafzPPKTF3C9o3pGV/view
+- M9 source record: https://drive.google.com/file/d/1X94E9RyxCrDXuRUgafzPPKTF3C9o3pGV/view
 - Existing M9 notebook and exported result files. The CSV source is m9_reit_fall_rules.csv, not the Excel workbook. Retain the source hash and all configurations.
 - Activity: https://classroom.emeritus.org/courses/19412/discussion_topics/999446?module_item_id=3365086
 
@@ -26,8 +33,8 @@ Act as my ML research and model-validation assistant. Continue my existing Stage
 
 - Discussion draft under 600 words answering all five activity prompts, with actual findings and limits; write naturally for classmates.
 - Evidence memo: problem, data lineage, method, numerical results, rules, interpretation, limitations and next steps.
-- Master Excel: raw/processed data, tuning grid, folds, benchmarks, surrogate, feature importance, checks and sources; distinguish immutable Python outputs from recalculated Excel metrics. Private licensed data must not be published.
-- Notebook and public-safe GitHub README with reproducible instructions, no raw data, no row-level licensed observations, no credentials.
+- Master Excel: raw/processed data, tuning grid, folds, benchmarks, surrogate, feature importance, checks and sources; distinguish immutable Python outputs from recalculated Excel metrics. Use the supplied data and record its actual source and terms. Do not assume it is proprietary.
+- Notebook and GitHub README with reproducible instructions and the matching supplied input pack. Exclude email correspondence and email addresses from the hub.
 
 Before delivery verify figures against notebook exports, reconcile sample and confusion counts, and identify anything not verified. Do not post to the discussion board or push to GitHub without my instruction.
 

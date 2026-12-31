@@ -1,63 +1,27 @@
-# Non-Technical Summary
+# Nontechnical Summary: Current UK REIT Studies
 
-## Current file update - 31 December 2026
+Martin Griffin | Modules 1-9 | Updated 31 December 2026
 
-The hub now includes seven completed calculation notebooks and the Module 9 R6 report and full pack. [Current results](../RECONSTRUCTION_STATUS.md) give the definitions and output summaries for the latest calculations. [Module 9](M09_Decision_Trees.md) records the decision-tree study. The earlier study documentation below is retained with its original samples and definitions.
+## Question
 
+Can machine learning improve the identification of relative value and financial resilience across UK listed REITs in a higher-rate environment, compared with conventional investment and credit models, UK government bonds and sterling corporate bonds?
 
-Documentation updated, 31 December 2026. Covers Stage 1. Stage 2 will be added from Module 12.
+## What Has Been Done
 
-## 1. The question
+The current work investigates how UK property shares move together and with rates, then tests whether models generalise to later dates. Seven calculation notebooks cover probability, statistics, splitting, performance, validation, KNN sensitivity and bond-file reconciliation. Module 9 adds decision-tree teaching and an independently refitted historical classifier.
 
-&nbsp;
+The ten-company daily snapshot has 1,260 price rows and 1,259 return rows. The separate Module 9 classifier has 2,072 development observations, a 30-row embargo and 800 historical holdout observations. Those observations are issuer-months, not 800 independent market periods.
 
-UK property companies listed on the stock market (REITs) fell sharply when interest rates rose in 2022. The question is whether a model can give useful warning of a large fall, and how closely the sector's movements are associated with government bond yields.
+## What the Results Show
 
-## 2. What was done
+Shares co-move much more than an independence assumption implies. Rate associations are material in this sample, but an association is not a causal forecast. Random splitting can overstate performance relative to chronological tests. The current M7 model does not beat its majority baseline. M8's encouraging test result does not continue in its later window. The M9 tree does not beat the retained simpler Brier comparator.
 
-&nbsp;
+These are useful negative and mixed findings: they limit the strength of any investment claim. The full relative-value and funding-resilience research plan remains a broader proposed study; these module results do not complete all of it.
 
-Five years of daily share prices for ten UK REITs were compared with UK government bond yields and the wider stock market, with longer histories used in later modules. Each module of the course added a method: probability, statistics, testing on unseen data, scoring and warning models. Models were tested on periods they had not seen, and compared with a simple rule: assume today's conditions continue.
+## What Remains Uncertain
 
-## 3. What was found
+The saved monthly bond files agree internally but their original source series and build route are not authenticated. Dividend adjustments, delisted-company coverage and real-time data vintages are incompletely established. Recreating current calculations does not prove the selection or test-data history of earlier experiments.
 
-&nbsp;
+## Files and Checks
 
-- Rates. Since July 2022, REIT returns have moved closely with the 10-year gilt yield. In a five-year regression, a 1 percentage point rise in the yield was associated with a fall of about 8% beyond the market's own move. This is an association, not proof that yields caused the fall.
-
-- Common movement. The ten companies tended to rise and fall together, so holding all ten gave limited diversification in this period.
-
-- Monthly returns. None of the tested models did better than assuming a return of zero.
-
-- Warnings. In the main test, no model beat the simple rule. Over 1995 to 2020 the chosen model matched it; on 2020 to 2026 it raised no warnings at all. In Module 8 a nearest-neighbour model beat the rule on its test period, but the advantage did not hold in the months that followed.
-
-- Holding or selling. A tuned model that chose each month between property shares and cash did no better than simply holding, for British Land since 2013 and for US property companies since 2000.
-
-- Measuring risk. Since August 2022, British Land shares have fallen about 17% for each 1 percentage point rise in the gilt yield, before allowing for the wider market. This helps in deciding how much to hold. It does not say what happens next.
-
-- Testing method. In deliberate demonstrations, shuffling dates before testing made weak models look strong. When models were tested in date order, that effect disappeared.
-
-## 4. What it means
-
-&nbsp;
-
-Rate conditions are worth monitoring closely. On the evidence so far, no model here should be relied on to call the next fall, and the simple rule remains the benchmark.
-
-## 5. Limits
-
-&nbsp;
-
-The data cover mainly one interest-rate cycle and only companies still listed today. Some results rest on a single test period. This is course work, not investment advice.
-
-Evidence status: implementation checks pass, and the missing Module 8 aggregate outputs have been recovered from the original saved notebook. Some other module outputs and the original bond compilation remain unverified. The [verification register](verification_2026_12_31.md) separates these remaining dependencies from the completed documentation update.
-
-## 6. Further reading
-
-&nbsp;
-
-| Topic | Link |
-|---|---|
-| UK interest rates and gilt yields | [Bank of England Database](https://www.bankofengland.co.uk/boeapps/database/) |
-| Listed real estate in Europe | [EPRA](https://www.epra.com/) |
-| Testing models on time-ordered data | [scikit-learn: time series split](https://scikit-learn.org/stable/modules/cross_validation.html#time-series-split) |
-| Model cards | [Google Model Cards](https://modelcards.withgoogle.com/) |
+[Current results](../RECONSTRUCTION_STATUS.md), [datasheet](datasheet.md), [model card](model_card.md) and [run guide](../RUN_GUIDE.md) describe the same current release. The update report distinguishes file matching from documentation and reproduction checks. No Imperial grade, submission or certificate-completion claim is made.
