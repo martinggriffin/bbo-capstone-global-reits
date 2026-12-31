@@ -7,7 +7,7 @@
 | Period | January 1990 to November 2026 |
 | Unit | Per cent a year, month-end value |
 | Prepared | 21 December 2026, Martin Griffin |
-| Status | Draft. Values, source series, units and coverage pending verification against each source before upload |
+| Status | Compiled file present in repository. Values, source series, units and coverage pending reconciliation to original sources. |
 | Use in the capstone | Rate driver for listed property in Modules 3–8; global extension from Module 8 |
 
 ## 1. Columns
@@ -43,7 +43,7 @@ Blank cells mean no data for that market in that month.
 
 &nbsp;
 
-Daily yields from each central bank or finance ministry, reduced to the last observation in each month and joined on month end. Build script: src/pull_global_bonds.py (already in the live repository).
+The repository includes a compiled monthly bond-yield series. The Bank of England is the recorded source for UK gilt yields. The separate script pull_global_bonds.py downloads EODHD yields; the workbook names build_global_bonds.py. The exact procedure used to build this CSV and reconciliation to original central-bank series have not been established. The source labels above are recorded provenance, not independently reconciled observations.
 
 ## 4. Caveats
 
@@ -57,4 +57,4 @@ Daily yields from each central bank or finance ministry, reduced to the last obs
 
 - Sources to confirm. Each series should be checked against the source's own published figures before it is relied on.
 
-- Public data only. REIT returns are kept out of this file because they come from licensed price data.
+- REIT returns are kept out of this file because they come from licensed price data. Confirm provenance and applicable redistribution terms for the compiled yields before further reuse.
