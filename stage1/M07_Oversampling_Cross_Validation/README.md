@@ -1,5 +1,18 @@
 # Module 7: Advanced Predictive Performance Evaluation
 
+## Current files - 31 December 2026
+
+Training-only selection, oversampling and purged validation calculations are complete.
+
+- [Current calculation notebook](../../notebooks/M7_Validation_Reconstructed_31Dec2026.ipynb)
+- [Complete executed calculation pack](../../Imperial_ML_Calculations_Through_M9_31Dec2026.zip)
+- [Current results and study definitions](../../RECONSTRUCTION_STATUS.md)
+- [Drive copy of the calculation pack](https://drive.google.com/file/d/1wNcjo7uGGZwgSm3aqCGzV7FNNUJ6PDEm/view)
+
+The original narrative below records the earlier study. Use the current results page for the 31 December calculations where the sample or definition differs.
+
+## Earlier study record
+
 Capstone, Stage 1
 
 | | |
@@ -8,7 +21,7 @@ Capstone, Stage 1
 | Module | 7 of 25: Advanced Predictive Performance Evaluation |
 | Author | Martin Griffin |
 | Work dated | 13–14 December 2026 |
-| Status | Analysis complete. Experiment 1 figures re-checked against the saved notebook outputs. Experiment 2 pending verification. The 7.1 post is on Canvas (21 December 2026) |
+| Status | Current calculation notebook and result pack available; original study below retained as an archive |
 
 Purpose. To test whether oversampling and cross-validation, applied with leakage controls, give a usable warning of large falls in UK listed property.
 
