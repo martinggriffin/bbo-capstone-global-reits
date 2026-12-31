@@ -9,7 +9,7 @@ Capstone, Stage 1
 | Author | Martin Griffin |
 | Work dated | December 2026 |
 | Updated | 28 December 2026 |
-| Status | Complete. Figures re-checked against the notebook outputs. The 8.1 post is on Canvas (28 December 2026) |
+| Status | Findings documented; supporting outputs incomplete. The 8.1 post is recorded as posted on Canvas (28 December 2026). |
 
 Purpose. To test whether a tuned nearest-neighbour model can tell, in advance, when UK listed property will be highly sensitive to gilt yields, and whether tuning adds anything over simpler models. Three further experiments apply tuning to interest rates and inflation, to one company (British Land) and to 54 years of US property shares.
 
@@ -76,8 +76,8 @@ Set-up of experiment 1:
 | 3 | The KNN gain was small and uncertain | 3.57 percentage points of accuracy over the base rate; 95% block-bootstrap interval 0 to 10 points | The interval includes zero |
 | 4 | The skill came from rarely calling "low" | KNN found 16 of 111 low-sensitivity windows and 308 of 309 sensitive ones | 73.6% of test dates were sensitive, so the base rate alone scores 73.6% accuracy |
 | 5 | The advantage was not confirmed in the follow-up | On the next 90 dates every model had 50% balanced accuracy. KNN predicted "sensitive" every time and missed all 9 low windows | 90 dates, 5 non-overlapping |
-| 6 | Tree models did not beat the base rate | Random forest MCC 0.013; gradient boosting 0.000 on the test period | One grid each |
-| 7 | KNN ranking of companies showed limited persistence | Expanding monthly KNN regression (k = 31): top three beat the ten-name average in 14 of 22 months by 0.11 points a month on average; the bottom three averaged 0.26 points; rank correlation 0.04 | Before trading costs; 22 months |
+| 6 | Tree models did not beat the base rate | Reported in private working notes; supporting outputs not independently verified in this repository: random forest MCC 0.013; gradient boosting 0.000 on the test period | One grid each |
+| 7 | KNN ranking of companies showed limited persistence | Reported in private working notes; supporting outputs not independently verified in this repository: expanding monthly KNN regression (k = 31): top three beat the ten-name average in 14 of 22 months by 0.11 points a month on average; the bottom three averaged 0.26 points; rank correlation 0.04 | Before trading costs; 22 months |
 
 Two further checks were run on 28 December 2026, after the test result was known. They explain the result and are not new evidence for the model.
 
@@ -168,7 +168,7 @@ The same method on the FTSE Nareit equity index with dividends, tuned on 1972 to
 
 &nbsp;
 
-- The −5% per 100 basis points threshold is an explicit modelling choice. Results at −3% and −7% were also run (section 28 of the notebook).
+- The −5% per 100 basis points threshold is an explicit modelling choice. Private working notes report sensitivity tests at −3% and −7% (cited notebook section 28); the supporting output has not been independently verified in this repository.
 
 - Overlapping labels reduce the independent evidence; intervals use a block bootstrap.
 
@@ -194,4 +194,4 @@ The same method on the FTSE Nareit equity index with dividends, tuned on 1972 to
 | m8_british_land_37_settings.csv, m8_us_reit_37_settings.csv | results/ | Scores for every setting in experiments 3 and 4 |
 | M8_400m_Capstone.ipynb | Author's Drive | The original study of experiment 1. Not uploaded: it embeds licensed price and company data |
 
-AI tools helped draft code and text. The analysis, checks and conclusions are the author's.
+See [How this work was produced](../../README.md#10-how-this-work-was-produced).
