@@ -49,11 +49,11 @@ Purpose. To test whether the way data is split changes the answer to "does the m
 
 | # | Finding | Evidence | Limitation |
 |---|---|---|---|
-| 1 | On the wine data, the random draw mattered more than the split ratio | Across 30 seeds, mean test accuracy 94.3% (60:20:20) and 94.9% (70:15:15), each ranging about 85%–100% | Course data, 178 rows |
+| 1 | On the wine data, the random draw mattered more than the split ratio | Reported in private working notes (supporting outputs not independently verified in this repository): across 30 seeds, mean test accuracy 94.3% (60:20:20) and 94.9% (70:15:15), each ranging about 85%–100% | Course data, 178 rows |
 | 2 | In each of the three property experiments, the random split scored higher than the time-ordered split | Test accuracy, random against chronological: Irish 79.6% vs 61.2%; US REITs 82.5% vs 25.0%; UK REITs 56.4% vs 46.8% | One split per data set |
 | 3 | On UK REITs, the tested models did not outperform a majority-class baseline under walk-forward validation | 52.4% against 52.8% for always predicting the training majority | Daily direction only |
-| 4 | Flexible models showed the largest gap between random and walk-forward results | Random forest 85% and gradient boosting 84% on a random split; 53–54% walk-forward | Intervals for every model's edge over the baseline span zero |
-| 5 | Aligning data to publication dates lowered the Irish score | 74.5% to 66.5% | Release lag estimated at about seven weeks |
+| 4 | Flexible models showed the largest gap between random and walk-forward results | Reported in private working notes (supporting outputs not independently verified in this repository): random forest 85% and gradient boosting 84% on a random split; 53–54% walk-forward | Intervals for every model's edge over the baseline span zero |
+| 5 | Aligning data to publication dates lowered the Irish score | Reported in private working notes (supporting outputs not independently verified in this repository): 74.5% to 66.5% | Release lag estimated at about seven weeks |
 
 The gap between random and time-ordered results is consistent with leakage from overlapping forward windows, which place near-identical rows in both training and test sets. This mechanism was not tested separately.
 
@@ -92,4 +92,4 @@ The gap between random and time-ordered results is consistent with leakage from 
 | M5_1_UK_REIT_Splitting.ipynb | notebooks/ | Pending upload |
 | M5_1_Property_TimeSeries_Splitting.ipynb | notebooks/ | Pending upload |
 
-AI tools helped draft code and text. The analysis, checks and conclusions are the author's.
+See [How this work was produced](../../README.md#10-how-this-work-was-produced).
