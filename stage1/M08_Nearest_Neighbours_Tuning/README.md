@@ -1,5 +1,18 @@
 # Module 8: Nearest Neighbours and Hyperparameter Tuning
 
+## Current files - 31 December 2026
+
+Historical rerun and all 30 sensitivity combinations are complete.
+
+- [Current calculation notebook](../../notebooks/M8_Reconstructed_Support_31Dec2026.ipynb)
+- [Complete executed calculation pack](../../Imperial_ML_Calculations_Through_M9_31Dec2026.zip)
+- [Current results and study definitions](../../RECONSTRUCTION_STATUS.md)
+- [Drive copy of the calculation pack](https://drive.google.com/file/d/1wNcjo7uGGZwgSm3aqCGzV7FNNUJ6PDEm/view)
+
+The original narrative below records the earlier study. Use the current results page for the 31 December calculations where the sample or definition differs.
+
+## Earlier study record
+
 Capstone, Stage 1
 
 | | |
@@ -9,7 +22,7 @@ Capstone, Stage 1
 | Author | Martin Griffin |
 | Work dated | December 2026 |
 | Updated | 31 December 2026 |
-| Status | Findings documented; recovered aggregate outputs hosted and checked against the saved original notebook. Empirical rerun outstanding. The 8.1 post is recorded as posted on Canvas (28 December 2026). |
+| Status | Current calculation notebook and result pack available; original study below retained as an archive |
 
 Purpose. To test whether a tuned nearest-neighbour model can tell, in advance, when UK listed property will be highly sensitive to gilt yields, and whether tuning adds anything over simpler models. Three further experiments apply tuning to interest rates and inflation, to one company (British Land) and to 54 years of US property shares.
 
